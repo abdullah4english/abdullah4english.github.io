@@ -112,6 +112,15 @@ h2{font-size:clamp(30px,4.6vw,54px)}
 .hero .topbar{gap:8px;padding:22px 20px}
 .hero .topbar .btn{padding:12px 16px;font-size:14.5px}
 @media(max-width:1020px){.pill{display:none}.logo span{display:none}}
+.menubtn{display:none;width:44px;height:44px;border-radius:50%;border:2px solid #111;background:transparent;cursor:pointer;padding:0;align-items:center;justify-content:center;flex:none}
+.menubtn svg{width:22px;height:22px;stroke:#111;stroke-width:2.5;fill:none;stroke-linecap:round}
+@media(max-width:1020px){
+.menubtn{display:inline-flex}
+.pill.open{display:flex;flex-direction:column;gap:2px;position:fixed;left:14px;right:14px;top:78px;z-index:300;border-radius:26px;padding:10px;max-height:calc(100vh - 100px);overflow:auto;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.pill.open a{font-size:17px;padding:14px 18px}
+}
+@media(max-width:420px){.tbr .btn{padding:11px 14px;font-size:14px}}
+
 
 
 /* ---------- social ---------- */
@@ -898,6 +907,21 @@ if(!window.claude){window.claude={use:function(){return Promise.resolve(null);}}
   });
 
 
+
+  /* mobile menu */
+  (function(){
+    [].forEach.call(document.querySelectorAll('.topbar'),function(tb){
+      var nav=tb.querySelector('nav.pill'),tbr=tb.querySelector('.tbr');if(!nav||!tbr)return;
+      var b=document.createElement('button');b.type='button';b.className='menubtn';b.setAttribute('aria-label','Menü');b.setAttribute('aria-expanded','false');
+      b.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+      tbr.appendChild(b);
+      function close(){nav.classList.remove('open');b.setAttribute('aria-expanded','false');}
+      b.addEventListener('click',function(e){e.stopPropagation();var o=nav.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+      nav.addEventListener('click',function(e){if(e.target.closest('a'))close();});
+      document.addEventListener('click',function(e){if(!nav.contains(e.target))close();});
+      window.addEventListener('hashchange',close);window.addEventListener('resize',close);
+    });
+  })();
 
   /* page router: #kitaplar = stories, #aktiviteler = activities, #oyunlar = games, everything else = home */
   (function(){
@@ -2353,7 +2377,7 @@ var PAIRS=[
 ["Hakkımda","About"],["Programlar","Programs"],["Öğretmenler","Teachers"],["Hikâyeler","Stories"],["Aktiviteler","Activities"],["Oyunlar","Games"],["Seviye testi","Level test"],["Fiyatlar","Pricing"],["SSS","FAQ"],["Ücretsiz deneme","Free trial"],
 ["Kitaplar","Books"],["Seviyeni seç, kitabı aç","Choose your level, open the book"],["Ücretsiz PDF kitaplar","Free PDF books"],["Seviyene uygun çalışma kitaplarını ve konuşma programlarını ücretsiz aç, indir ve yazdır.","Open, download and print workbooks and speaking programs for your level, free."],["Çalışma kitapları (Workbook)","Workbooks"],["Konuşma programları (Speaking Program)","Speaking Programs"],["Üniteler, okuma parçaları, gramer, alıştırmalar ve cevap anahtarı.","Units, reading texts, grammar, exercises and answer key."],["Haftalık konuşma planı, diyaloglar ve gerçek hayat görevleri.","Weekly speaking plan, dialogues and real-life tasks."],
 ["WhatsApp Geri Bildirim","WhatsApp Feedback"],["/ ay","/ month"],["Sadece geri bildirim almak istiyorsan: yazılı ve sesli çalışmalarına WhatsApp'tan geri bildirim. 500'e kadar hikâyeye ve 10 kitaba erişim.","Just want feedback? Get feedback on your written and spoken work via WhatsApp, plus access to up to 500 stories and 10 books."],
-["Hayalin büyük olsun, İngilizce de ona yetsin.","Dream big, and let your English keep up."],
+["Menü","Menu"],["Hayalin büyük olsun, İngilizce de ona yetsin.","Dream big, and let your English keep up."],
 ["Konuşma, IELTS ve iş İngilizcesi için birebir ve küçük grup dersleri. İlk ders ücretsiz: seviyeni belirleyelim, hedefine göre plan çıkaralım.","One-to-one and small-group lessons for speaking, IELTS and business English. The first lesson is free: we find your level and build a plan around your goal."],
 ["Ücretsiz deneme dersi al","Book a free trial lesson"],["3 dakikada seviyeni öğren","Find your level in 3 minutes"],
 ["Harika gidiyorsun!","You're doing great!"],["Takip et","Follow"],["Abone ol","Subscribe"],
