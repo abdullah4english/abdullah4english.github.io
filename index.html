@@ -113,6 +113,20 @@ h2{font-size:clamp(30px,4.6vw,54px)}
 .hero .topbar .btn{padding:12px 16px;font-size:14.5px}
 @media(max-width:1020px){.pill{display:none}.logo span{display:none}}
 .hub .rc{justify-content:space-between}.hub .rc .btn{align-self:flex-start;margin-top:10px}
+.dd{position:relative;display:flex;align-items:center}
+.ddb{background:transparent;border:0;color:#fff;font:inherit;font-weight:600;font-size:15px;padding:11px 18px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.hero .ddb{padding:10px 8px;font-size:13.5px}
+.ddb:hover,.dd.open .ddb{background:rgba(255,255,255,.12);color:var(--yellow)}
+.ddm{display:none;position:absolute;top:calc(100% + 8px);left:0;min-width:190px;background:var(--deep);border-radius:22px;padding:8px;flex-direction:column;z-index:250;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.dd.open .ddm{display:flex}
+.ddm a{padding:12px 16px!important;font-size:15px!important}
+@media(max-width:1020px){
+.dd{flex-direction:column;align-items:stretch}
+.ddb{text-align:left;font-size:17px;padding:14px 18px;cursor:default;pointer-events:none;opacity:.7}
+.ddb i{display:none}
+.ddm{display:flex;position:static;box-shadow:none;background:transparent;padding:0 0 0 14px;min-width:0}
+.ddm a{font-size:17px!important;padding:14px 18px!important}
+}
 .menubtn{display:none;width:44px;height:44px;border-radius:50%;border:2px solid #111;background:transparent;cursor:pointer;padding:0;align-items:center;justify-content:center;flex:none}
 .menubtn svg{width:22px;height:22px;stroke:#111;stroke-width:2.5;fill:none;stroke-linecap:round}
 @media(max-width:1020px){
@@ -467,11 +481,8 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <nav class="pill" aria-label="Ana menü">
       <a href="#hakkimda">Hakkımda</a>
       <a href="#programlar">Programlar</a>
-      <a href="#pdfkitaplar">Kitaplar</a>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#pdfkitaplar">Kitaplar</a><a href="#kitaplar">Hikâyeler</a><a href="#aktiviteler">Aktiviteler</a><a href="#oyunlar">Oyunlar</a></div></div>
       <a href="#ogretmenler">Öğretmenler</a>
-      <a href="#kitaplar">Hikâyeler</a>
-      <a href="#aktiviteler">Aktiviteler</a>
-      <a href="#oyunlar">Oyunlar</a>
       <a href="#konusmatesti">Konuşma testi</a>
       <a href="#fiyatlar">Fiyatlar</a>
       <a href="#sss">SSS</a>
@@ -568,16 +579,6 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
       <article class="tcard"><div class="tph"><img src="img/teacher-kiana.svg" width="400" height="400" alt="Kiana" loading="lazy"></div><h3>Kiana</h3><p>İngilizce öğretmeni</p></article>
       <article class="tcard"><div class="tph"><img src="img/teacher-burcu.svg" width="400" height="400" alt="Burcu" loading="lazy"></div><h3>Burcu</h3><p>İngilizce öğretmeni</p></article>
     </div>
-  </div>
-</section>
-
-<!-- FREE HUB -->
-<section class="panel reading hub" id="kaynaklar" style="margin-top:16px">
-  <div class="inner">
-    <div class="kicker">Ücretsiz Öğrenme Merkezi</div>
-    <h2>Dersler arasında da çalış</h2>
-    <p class="lead">Kitaplar, hikâyeler, aktiviteler ve oyunlar tek yerde. Hepsi ücretsiz, telefonda da rahat çalışır.</p>
-    <div class="rgrid"><article class="rc"><div><span class="lv">PDF</span><h3>Kitaplar</h3><p>9 PDF kitap: A1–C1 çalışma kitapları ve konuşma programları.</p></div><a class="btn" href="#pdfkitaplar">Kitaplara git</a></article><article class="rc"><div><span class="lv">150</span><h3>Hikâyeler</h3><p>Seviyene göre kısa hikâyeler, kelime listeleri ve sorular.</p></div><a class="btn" href="#kitaplar">Hikâyeleri oku</a></article><article class="rc"><div><span class="lv">5</span><h3>Aktiviteler</h3><p>Gramer, kelime, cümle, konuşma ve dinleme alıştırmaları.</p></div><a class="btn" href="#aktiviteler">Aktivitelere git</a></article><article class="rc"><div><span class="lv">Fun</span><h3>Oyunlar</h3><p>Çocuklar ve yetişkinler için eğlenceli İngilizce oyunlar.</p></div><a class="btn" href="#oyunlar">Oyun oyna</a></article></div>
   </div>
 </section>
 
@@ -709,10 +710,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
     <nav class="pill" aria-label="Menü">
       <a href="#top">Ana sayfa</a>
-      <a href="#kitaplar">Hikâyeler</a>
-      <a href="#pdfkitaplar">Kitaplar</a>
-      <a href="#aktiviteler">Aktiviteler</a>
-      <a href="#oyunlar">Oyunlar</a>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#pdfkitaplar">Kitaplar</a><a href="#kitaplar">Hikâyeler</a><a href="#aktiviteler">Aktiviteler</a><a href="#oyunlar">Oyunlar</a></div></div>
       <a href="#fiyatlar">Fiyatlar</a>
       <a href="#iletisim">İletişim</a>
     </nav>
@@ -741,8 +739,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
     <nav class="pill" aria-label="Menü">
       <a href="#top">Ana sayfa</a>
-      <a href="#aktiviteler">Aktiviteler</a>
-      <a href="#oyunlar">Oyunlar</a>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#pdfkitaplar">Kitaplar</a><a href="#kitaplar">Hikâyeler</a><a href="#aktiviteler">Aktiviteler</a><a href="#oyunlar">Oyunlar</a></div></div>
       <a href="#fiyatlar">Fiyatlar</a>
       <a href="#iletisim">İletişim</a>
     </nav>
@@ -773,8 +770,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
     <nav class="pill" aria-label="Menü">
       <a href="#top">Ana sayfa</a>
-      <a href="#kitaplar">Hikâyeler</a>
-      <a href="#oyunlar">Oyunlar</a>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#pdfkitaplar">Kitaplar</a><a href="#kitaplar">Hikâyeler</a><a href="#aktiviteler">Aktiviteler</a><a href="#oyunlar">Oyunlar</a></div></div>
       <a href="#fiyatlar">Fiyatlar</a>
       <a href="#iletisim">İletişim</a>
     </nav>
@@ -803,9 +799,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
     <nav class="pill" aria-label="Menü">
       <a href="#top">Ana sayfa</a>
-      <a href="#kitaplar">Hikâyeler</a>
-      <a href="#pdfkitaplar">Kitaplar</a>
-      <a href="#aktiviteler">Aktiviteler</a>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#pdfkitaplar">Kitaplar</a><a href="#kitaplar">Hikâyeler</a><a href="#aktiviteler">Aktiviteler</a><a href="#oyunlar">Oyunlar</a></div></div>
       <a href="#iletisim">İletişim</a>
     </nav>
     <span class="tbr"><a class="btn" href="#top">← Ana sayfa</a><button type="button" class="langbtn" aria-label="Language">EN</button></span>
@@ -919,6 +913,20 @@ if(!window.claude){window.claude={use:function(){return Promise.resolve(null);}}
   });
 
 
+
+  /* dropdown */
+  (function(){
+    [].forEach.call(document.querySelectorAll('.dd'),function(d){
+      var b=d.querySelector('.ddb');
+      function close(){d.classList.remove('open');b.setAttribute('aria-expanded','false');}
+      b.addEventListener('click',function(e){e.stopPropagation();var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+      d.addEventListener('mouseenter',function(){if(window.innerWidth>1020){d.classList.add('open');}});
+      d.addEventListener('mouseleave',close);
+      d.addEventListener('click',function(e){if(e.target.closest('.ddm a'))close();});
+      document.addEventListener('click',function(e){if(!d.contains(e.target))close();});
+      window.addEventListener('hashchange',close);
+    });
+  })();
 
   /* mobile menu */
   (function(){
@@ -2390,7 +2398,7 @@ var PAIRS=[
 ["Kitaplar","Books"],["Seviyeni seç, kitabı aç","Choose your level, open the book"],["Ücretsiz PDF kitaplar","Free PDF books"],["Seviyene uygun çalışma kitaplarını ve konuşma programlarını ücretsiz aç, indir ve yazdır.","Open, download and print workbooks and speaking programs for your level, free."],["Çalışma kitapları (Workbook)","Workbooks"],["Konuşma programları (Speaking Program)","Speaking Programs"],["Üniteler, okuma parçaları, gramer, alıştırmalar ve cevap anahtarı.","Units, reading texts, grammar, exercises and answer key."],["Haftalık konuşma planı, diyaloglar ve gerçek hayat görevleri.","Weekly speaking plan, dialogues and real-life tasks."],
 ["WhatsApp Geri Bildirim","WhatsApp Feedback"],["/ ay","/ month"],["Sadece geri bildirim almak istiyorsan: yazılı ve sesli çalışmalarına WhatsApp'tan geri bildirim. 500'e kadar hikâyeye ve 10 kitaba erişim.","Just want feedback? Get feedback on your written and spoken work via WhatsApp, plus access to up to 500 stories and 10 books."],
 ["Menü","Menu"],["Telefon numaran","Your phone number"],["Ücretsiz Öğrenme Merkezi","Free Learning Hub"],["Dersler arasında da çalış","Keep practicing between lessons"],["Kitaplar, hikâyeler, aktiviteler ve oyunlar tek yerde. Hepsi ücretsiz, telefonda da rahat çalışır.","Books, stories, activities and games in one place. All free, and easy to use on your phone."],["9 PDF kitap: A1–C1 çalışma kitapları ve konuşma programları.","9 PDF books: A1–C1 workbooks and speaking programs."],["Seviyene göre kısa hikâyeler, kelime listeleri ve sorular.","Short stories for your level, with word lists and questions."],["Gramer, kelime, cümle, konuşma ve dinleme alıştırmaları.","Grammar, vocabulary, sentence, speaking and listening practice."],["Çocuklar ve yetişkinler için eğlenceli İngilizce oyunlar.","Fun English games for kids and adults."],["Kitaplara git","Go to books"],["Hikâyeleri oku","Read stories"],["Aktivitelere git","Go to activities"],["Oyun oyna","Play games"],
-["Hayalin büyük olsun, İngilizce de ona yetsin.","Dream big, and let your English keep up."],
+["Ücretsiz Kaynaklar","Free Resources"],["Hayalin büyük olsun, İngilizce de ona yetsin.","Dream big, and let your English keep up."],
 ["Konuşma, IELTS ve iş İngilizcesi için birebir ve küçük grup dersleri. İlk ders ücretsiz: seviyeni belirleyelim, hedefine göre plan çıkaralım.","One-to-one and small-group lessons for speaking, IELTS and business English. The first lesson is free: we find your level and build a plan around your goal."],
 ["Ücretsiz deneme dersi al","Book a free trial lesson"],["3 dakikada seviyeni öğren","Find your level in 3 minutes"],
 ["Harika gidiyorsun!","You're doing great!"],["Takip et","Follow"],["Abone ol","Subscribe"],
