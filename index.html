@@ -125,6 +125,11 @@ h2{font-size:clamp(30px,4.6vw,54px)}
 .dd{flex-direction:column;align-items:stretch}
 .ddb{text-align:left;font-size:17px;padding:14px 18px;cursor:default;pointer-events:none;opacity:.7}
 .ddb i{display:none}
+.subt i{transition:transform .2s}
+.sub.open>.subt i{transform:rotate(90deg)}
+.sub>.subm,.sub:hover>.subm{display:none;position:static;box-shadow:none;background:transparent;padding:0 0 0 14px;margin:0;min-width:0}
+.sub.open>.subm{display:flex}
+.subm:before{display:none}
 .ddm:before{display:none}
 .ddm{display:flex;position:static;margin-top:0;box-shadow:none;background:transparent;padding:0 0 0 14px;min-width:0}
 .ddm a{font-size:17px!important;padding:14px 18px!important}
@@ -141,6 +146,12 @@ h2{font-size:clamp(30px,4.6vw,54px)}
 .pg .others{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .pg .others a{border:2px solid var(--ink);border-radius:999px;padding:10px 18px;font-weight:700;color:inherit;text-decoration:none}
 .pg .others a:hover{background:var(--ink);color:var(--bg)}
+.sub{position:relative}
+.sub>.subt{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.subm{display:none;position:absolute;left:100%;top:-8px;margin-left:-2px;min-width:170px;background:var(--deep);border-radius:22px;padding:8px;flex-direction:column;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.subm:before{content:"";position:absolute;top:0;bottom:0;left:-14px;width:14px}
+.sub:hover>.subm,.sub.open>.subm{display:flex}
+.sub:hover>.subt{background:rgba(255,255,255,.12);color:var(--yellow)}
 .menubtn{display:none;width:44px;height:44px;border-radius:50%;border:2px solid #111;background:transparent;cursor:pointer;padding:0;align-items:center;justify-content:center;flex:none}
 .menubtn svg{width:22px;height:22px;stroke:#111;stroke-width:2.5;fill:none;stroke-linecap:round}
 @media(max-width:1020px){
@@ -495,7 +506,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <nav class="pill" aria-label="Ana menü">
       <a href="#hakkimda">Hakkımda</a>
       <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Programlar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#program-temel">Temel İngilizce</a><a href="#program-konusma">Konuşma Pratiği</a><a href="#program-ielts">IELTS Hazırlık</a><a href="#program-is">İş İngilizcesi</a><a href="#program-cocuk">Çocuklar İçin İngilizce</a></div></div>
-      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#pdfkitaplar">Kitaplar</a><a href="#kitaplar">Hikâyeler</a><a href="#aktiviteler">Aktiviteler</a><a href="#oyunlar">Oyunlar</a></div></div>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Kitaplar<i aria-hidden="true"> ▸</i></a><div class="subm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Workbook<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A1_Workbook.pdf" target="_blank" rel="noopener">A1</a><a href="A2_Workbook.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Workbook.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Workbook.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Workbook.pdf" target="_blank" rel="noopener">C1</a></div></div><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Speaking Book<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">C1</a></div></div></div></div><div class="sub"><a class="subt" href="#kitaplar" data-has="1">Hikâyeler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#kitaplar" data-tab="#tabs" data-lv="A1">A1</a><a href="#kitaplar" data-tab="#tabs" data-lv="A2">A2</a><a href="#kitaplar" data-tab="#tabs" data-lv="B1">B1</a><a href="#kitaplar" data-tab="#tabs" data-lv="B2">B2</a><a href="#kitaplar" data-tab="#tabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#aktiviteler" data-has="1">Aktiviteler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#aktiviteler" data-tab="#atabs" data-lv="A1">A1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="A2">A2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B1">B1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B2">B2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#oyunlar" data-has="1">Oyunlar<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#oyunlar" data-tab="#gaud" data-idx="0">Çocuklar (7–15 yaş)</a><a href="#oyunlar" data-tab="#gaud" data-idx="1">Yetişkinler (16+)</a></div></div></div></div>
       <a href="#ogretmenler">Öğretmenler</a>
       <a href="#konusmatesti">Konuşma testi</a>
       <a href="#fiyatlar">Fiyatlar</a>
@@ -725,7 +736,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <nav class="pill" aria-label="Menü">
       <a href="#top">Ana sayfa</a>
       <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Programlar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#program-temel">Temel İngilizce</a><a href="#program-konusma">Konuşma Pratiği</a><a href="#program-ielts">IELTS Hazırlık</a><a href="#program-is">İş İngilizcesi</a><a href="#program-cocuk">Çocuklar İçin İngilizce</a></div></div>
-      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#pdfkitaplar">Kitaplar</a><a href="#kitaplar">Hikâyeler</a><a href="#aktiviteler">Aktiviteler</a><a href="#oyunlar">Oyunlar</a></div></div>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Kitaplar<i aria-hidden="true"> ▸</i></a><div class="subm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Workbook<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A1_Workbook.pdf" target="_blank" rel="noopener">A1</a><a href="A2_Workbook.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Workbook.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Workbook.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Workbook.pdf" target="_blank" rel="noopener">C1</a></div></div><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Speaking Book<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">C1</a></div></div></div></div><div class="sub"><a class="subt" href="#kitaplar" data-has="1">Hikâyeler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#kitaplar" data-tab="#tabs" data-lv="A1">A1</a><a href="#kitaplar" data-tab="#tabs" data-lv="A2">A2</a><a href="#kitaplar" data-tab="#tabs" data-lv="B1">B1</a><a href="#kitaplar" data-tab="#tabs" data-lv="B2">B2</a><a href="#kitaplar" data-tab="#tabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#aktiviteler" data-has="1">Aktiviteler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#aktiviteler" data-tab="#atabs" data-lv="A1">A1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="A2">A2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B1">B1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B2">B2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#oyunlar" data-has="1">Oyunlar<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#oyunlar" data-tab="#gaud" data-idx="0">Çocuklar (7–15 yaş)</a><a href="#oyunlar" data-tab="#gaud" data-idx="1">Yetişkinler (16+)</a></div></div></div></div>
       <a href="#fiyatlar">Fiyatlar</a>
       <a href="#iletisim">İletişim</a>
     </nav>
@@ -748,7 +759,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
     <nav class="pill" aria-label="Menü">
       <a href="#top">Ana sayfa</a>
-      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#pdfkitaplar">Kitaplar</a><a href="#kitaplar">Hikâyeler</a><a href="#aktiviteler">Aktiviteler</a><a href="#oyunlar">Oyunlar</a></div></div>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Kitaplar<i aria-hidden="true"> ▸</i></a><div class="subm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Workbook<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A1_Workbook.pdf" target="_blank" rel="noopener">A1</a><a href="A2_Workbook.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Workbook.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Workbook.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Workbook.pdf" target="_blank" rel="noopener">C1</a></div></div><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Speaking Book<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">C1</a></div></div></div></div><div class="sub"><a class="subt" href="#kitaplar" data-has="1">Hikâyeler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#kitaplar" data-tab="#tabs" data-lv="A1">A1</a><a href="#kitaplar" data-tab="#tabs" data-lv="A2">A2</a><a href="#kitaplar" data-tab="#tabs" data-lv="B1">B1</a><a href="#kitaplar" data-tab="#tabs" data-lv="B2">B2</a><a href="#kitaplar" data-tab="#tabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#aktiviteler" data-has="1">Aktiviteler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#aktiviteler" data-tab="#atabs" data-lv="A1">A1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="A2">A2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B1">B1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B2">B2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#oyunlar" data-has="1">Oyunlar<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#oyunlar" data-tab="#gaud" data-idx="0">Çocuklar (7–15 yaş)</a><a href="#oyunlar" data-tab="#gaud" data-idx="1">Yetişkinler (16+)</a></div></div></div></div>
       <a href="#fiyatlar">Fiyatlar</a>
       <a href="#iletisim">İletişim</a>
     </nav>
@@ -777,7 +788,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
     <nav class="pill" aria-label="Menü">
       <a href="#top">Ana sayfa</a>
-      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#pdfkitaplar">Kitaplar</a><a href="#kitaplar">Hikâyeler</a><a href="#aktiviteler">Aktiviteler</a><a href="#oyunlar">Oyunlar</a></div></div>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Kitaplar<i aria-hidden="true"> ▸</i></a><div class="subm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Workbook<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A1_Workbook.pdf" target="_blank" rel="noopener">A1</a><a href="A2_Workbook.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Workbook.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Workbook.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Workbook.pdf" target="_blank" rel="noopener">C1</a></div></div><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Speaking Book<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">C1</a></div></div></div></div><div class="sub"><a class="subt" href="#kitaplar" data-has="1">Hikâyeler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#kitaplar" data-tab="#tabs" data-lv="A1">A1</a><a href="#kitaplar" data-tab="#tabs" data-lv="A2">A2</a><a href="#kitaplar" data-tab="#tabs" data-lv="B1">B1</a><a href="#kitaplar" data-tab="#tabs" data-lv="B2">B2</a><a href="#kitaplar" data-tab="#tabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#aktiviteler" data-has="1">Aktiviteler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#aktiviteler" data-tab="#atabs" data-lv="A1">A1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="A2">A2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B1">B1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B2">B2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#oyunlar" data-has="1">Oyunlar<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#oyunlar" data-tab="#gaud" data-idx="0">Çocuklar (7–15 yaş)</a><a href="#oyunlar" data-tab="#gaud" data-idx="1">Yetişkinler (16+)</a></div></div></div></div>
       <a href="#fiyatlar">Fiyatlar</a>
       <a href="#iletisim">İletişim</a>
     </nav>
@@ -808,7 +819,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
     <nav class="pill" aria-label="Menü">
       <a href="#top">Ana sayfa</a>
-      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#pdfkitaplar">Kitaplar</a><a href="#kitaplar">Hikâyeler</a><a href="#aktiviteler">Aktiviteler</a><a href="#oyunlar">Oyunlar</a></div></div>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Kitaplar<i aria-hidden="true"> ▸</i></a><div class="subm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Workbook<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A1_Workbook.pdf" target="_blank" rel="noopener">A1</a><a href="A2_Workbook.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Workbook.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Workbook.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Workbook.pdf" target="_blank" rel="noopener">C1</a></div></div><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Speaking Book<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">C1</a></div></div></div></div><div class="sub"><a class="subt" href="#kitaplar" data-has="1">Hikâyeler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#kitaplar" data-tab="#tabs" data-lv="A1">A1</a><a href="#kitaplar" data-tab="#tabs" data-lv="A2">A2</a><a href="#kitaplar" data-tab="#tabs" data-lv="B1">B1</a><a href="#kitaplar" data-tab="#tabs" data-lv="B2">B2</a><a href="#kitaplar" data-tab="#tabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#aktiviteler" data-has="1">Aktiviteler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#aktiviteler" data-tab="#atabs" data-lv="A1">A1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="A2">A2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B1">B1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B2">B2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#oyunlar" data-has="1">Oyunlar<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#oyunlar" data-tab="#gaud" data-idx="0">Çocuklar (7–15 yaş)</a><a href="#oyunlar" data-tab="#gaud" data-idx="1">Yetişkinler (16+)</a></div></div></div></div>
       <a href="#fiyatlar">Fiyatlar</a>
       <a href="#iletisim">İletişim</a>
     </nav>
@@ -837,7 +848,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
     <nav class="pill" aria-label="Menü">
       <a href="#top">Ana sayfa</a>
-      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#pdfkitaplar">Kitaplar</a><a href="#kitaplar">Hikâyeler</a><a href="#aktiviteler">Aktiviteler</a><a href="#oyunlar">Oyunlar</a></div></div>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Kitaplar<i aria-hidden="true"> ▸</i></a><div class="subm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Workbook<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A1_Workbook.pdf" target="_blank" rel="noopener">A1</a><a href="A2_Workbook.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Workbook.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Workbook.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Workbook.pdf" target="_blank" rel="noopener">C1</a></div></div><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Speaking Book<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">C1</a></div></div></div></div><div class="sub"><a class="subt" href="#kitaplar" data-has="1">Hikâyeler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#kitaplar" data-tab="#tabs" data-lv="A1">A1</a><a href="#kitaplar" data-tab="#tabs" data-lv="A2">A2</a><a href="#kitaplar" data-tab="#tabs" data-lv="B1">B1</a><a href="#kitaplar" data-tab="#tabs" data-lv="B2">B2</a><a href="#kitaplar" data-tab="#tabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#aktiviteler" data-has="1">Aktiviteler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#aktiviteler" data-tab="#atabs" data-lv="A1">A1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="A2">A2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B1">B1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B2">B2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#oyunlar" data-has="1">Oyunlar<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#oyunlar" data-tab="#gaud" data-idx="0">Çocuklar (7–15 yaş)</a><a href="#oyunlar" data-tab="#gaud" data-idx="1">Yetişkinler (16+)</a></div></div></div></div>
       <a href="#iletisim">İletişim</a>
     </nav>
     <span class="tbr"><a class="btn" href="#top">← Ana sayfa</a><button type="button" class="langbtn" aria-label="Language">EN</button></span>
@@ -960,12 +971,33 @@ if(!window.claude){window.claude={use:function(){return Promise.resolve(null);}}
       b.addEventListener('click',function(e){e.stopPropagation();var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
       d.addEventListener('mouseenter',function(){if(window.innerWidth>1020){d.classList.add('open');}});
       d.addEventListener('mouseleave',close);
-      d.addEventListener('click',function(e){if(e.target.closest('.ddm a'))close();});
+      d.addEventListener('click',function(e){if(!e.defaultPrevented&&e.target.closest('.ddm a'))close();});
       document.addEventListener('click',function(e){if(!d.contains(e.target))close();});
       window.addEventListener('hashchange',close);
     });
   })();
 
+
+  /* nested menu */
+  (function(){
+    function pick(a){
+      var c=document.querySelector(a.getAttribute('data-tab'));if(!c)return;
+      var bs=c.querySelectorAll('button'),lv=a.getAttribute('data-lv'),idx=a.getAttribute('data-idx'),t=null;
+      if(lv){[].forEach.call(bs,function(b){if(b.firstChild&&b.firstChild.textContent.trim()===lv)t=b;});}
+      else if(idx!=null)t=bs[+idx];
+      if(t)t.click();
+    }
+    [].forEach.call(document.querySelectorAll('.subm a[data-tab]'),function(a){
+      a.addEventListener('click',function(){setTimeout(function(){pick(a);},60);});
+    });
+    [].forEach.call(document.querySelectorAll('.subt'),function(a){
+      a.addEventListener('click',function(e){
+        if(window.innerWidth<=1020){e.preventDefault();var p=a.parentNode,o=p.classList.contains('open');
+          [].forEach.call(p.parentNode.children,function(x){x.classList&&x.classList.remove('open');});
+          if(!o)p.classList.add('open');}
+      });
+    });
+  })();
 
   /* mobile menu */
   (function(){
@@ -976,7 +1008,7 @@ if(!window.claude){window.claude={use:function(){return Promise.resolve(null);}}
       tbr.appendChild(b);
       function close(){nav.classList.remove('open');b.setAttribute('aria-expanded','false');}
       b.addEventListener('click',function(e){e.stopPropagation();var o=nav.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
-      nav.addEventListener('click',function(e){if(e.target.closest('a'))close();});
+      nav.addEventListener('click',function(e){if(!e.defaultPrevented&&e.target.closest('a'))close();});
       document.addEventListener('click',function(e){if(!nav.contains(e.target))close();});
       window.addEventListener('hashchange',close);window.addEventListener('resize',close);
     });
@@ -2468,7 +2500,7 @@ var PAIRS=[
 ["Kitaplar","Books"],["Seviyeni seç, kitabı aç","Choose your level, open the book"],["Ücretsiz PDF kitaplar","Free PDF books"],["Seviyene uygun çalışma kitaplarını ve konuşma programlarını ücretsiz aç, indir ve yazdır.","Open, download and print workbooks and speaking programs for your level, free."],["Çalışma kitapları (Workbook)","Workbooks"],["Konuşma programları (Speaking Program)","Speaking Programs"],["Üniteler, okuma parçaları, gramer, alıştırmalar ve cevap anahtarı.","Units, reading texts, grammar, exercises and answer key."],["Haftalık konuşma planı, diyaloglar ve gerçek hayat görevleri.","Weekly speaking plan, dialogues and real-life tasks."],
 ["WhatsApp Geri Bildirim","WhatsApp Feedback"],["/ ay","/ month"],["Sadece geri bildirim almak istiyorsan: yazılı ve sesli çalışmalarına WhatsApp'tan geri bildirim. 500'e kadar hikâyeye ve 10 kitaba erişim.","Just want feedback? Get feedback on your written and spoken work via WhatsApp, plus access to up to 500 stories and 10 books."],
 ["Menü","Menu"],["Telefon numaran","Your phone number"],["Ücretsiz Öğrenme Merkezi","Free Learning Hub"],["Dersler arasında da çalış","Keep practicing between lessons"],["Kitaplar, hikâyeler, aktiviteler ve oyunlar tek yerde. Hepsi ücretsiz, telefonda da rahat çalışır.","Books, stories, activities and games in one place. All free, and easy to use on your phone."],["9 PDF kitap: A1–C1 çalışma kitapları ve konuşma programları.","9 PDF books: A1–C1 workbooks and speaking programs."],["Seviyene göre kısa hikâyeler, kelime listeleri ve sorular.","Short stories for your level, with word lists and questions."],["Gramer, kelime, cümle, konuşma ve dinleme alıştırmaları.","Grammar, vocabulary, sentence, speaking and listening practice."],["Çocuklar ve yetişkinler için eğlenceli İngilizce oyunlar.","Fun English games for kids and adults."],["Kitaplara git","Go to books"],["Hikâyeleri oku","Read stories"],["Aktivitelere git","Go to activities"],["Oyun oyna","Play games"],
-["Ücretsiz Kaynaklar","Free Resources"],["Hayalin büyük olsun, İngilizce de ona yetsin.","Dream big, and let your English keep up."],
+["Ücretsiz Kaynaklar","Free Resources"],["Çocuklar (7–15 yaş)","Kids (ages 7–15)"],["Yetişkinler (16+)","Adults (16+)"],["Hayalin büyük olsun, İngilizce de ona yetsin.","Dream big, and let your English keep up."],
 ["Konuşma, IELTS ve iş İngilizcesi için birebir ve küçük grup dersleri. İlk ders ücretsiz: seviyeni belirleyelim, hedefine göre plan çıkaralım.","One-to-one and small-group lessons for speaking, IELTS and business English. The first lesson is free: we find your level and build a plan around your goal."],
 ["Ücretsiz deneme dersi al","Book a free trial lesson"],["3 dakikada seviyeni öğren","Find your level in 3 minutes"],
 ["Harika gidiyorsun!","You're doing great!"],["Takip et","Follow"],["Abone ol","Subscribe"],
