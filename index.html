@@ -112,6 +112,55 @@ h2{font-size:clamp(30px,4.6vw,54px)}
 .hero .topbar{gap:8px;padding:22px 20px}
 .hero .topbar .btn{padding:12px 16px;font-size:14.5px}
 @media(max-width:1020px){.pill{display:none}.logo span{display:none}}
+.hub .rc{justify-content:space-between}.hub .rc .btn{align-self:flex-start;margin-top:10px}
+.dd{position:relative;display:flex;align-items:center}
+.ddb{background:transparent;border:0;color:#fff;font:inherit;font-weight:600;font-size:15px;padding:11px 18px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.hero .ddb{padding:10px 8px;font-size:13.5px}
+.ddb:hover,.dd.open .ddb{background:rgba(255,255,255,.12);color:var(--yellow)}
+.ddm{display:none;position:absolute;top:100%;margin-top:-4px;left:0;min-width:190px;background:var(--deep);border-radius:22px;padding:8px;flex-direction:column;z-index:250;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.dd.open .ddm{display:flex}
+.ddm:before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.ddm a{padding:12px 16px!important;font-size:15px!important}
+@media(max-width:1020px){
+.dd{flex-direction:column;align-items:stretch}
+.ddb{text-align:left;font-size:17px;padding:14px 18px;cursor:default;pointer-events:none;opacity:.7}
+.ddb i{display:none}
+.subt i{transition:transform .2s}
+.sub.open>.subt i{transform:rotate(90deg)}
+.sub>.subm,.sub:hover>.subm{display:none;position:static;box-shadow:none;background:transparent;padding:0 0 0 14px;margin:0;min-width:0}
+.sub.open>.subm{display:flex}
+.subm:before{display:none}
+.ddm:before{display:none}
+.ddm{display:flex;position:static;margin-top:0;box-shadow:none;background:transparent;padding:0 0 0 14px;min-width:0}
+.ddm a{font-size:17px!important;padding:14px 18px!important}
+}
+.ptag2{display:inline-block;background:rgba(0,0,0,.12);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;margin:0 0 14px}
+.pmore{display:inline-block;margin-top:12px;font-weight:800;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.pg h2{margin:44px 0 0;font-size:clamp(24px,3vw,32px)}.pg h2:first-child{margin-top:0}
+.pg ul.chk{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.pg ul.chk li{background:var(--soft);border-radius:18px;padding:14px 18px;font-weight:600}
+.pg ol.stp{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:12px;counter-reset:s}
+.pg ol.stp li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:var(--soft);border-radius:18px;padding:14px 18px}
+.pg ol.stp li:before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:800;display:grid;place-items:center}
+.pg .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.pg .others{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.pg .others a{border:2px solid var(--ink);border-radius:999px;padding:10px 18px;font-weight:700;color:inherit;text-decoration:none}
+.pg .others a:hover{background:var(--ink);color:var(--bg)}
+.sub{position:relative}
+.sub>.subt{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.subm{display:none;position:absolute;left:100%;top:-8px;margin-left:-2px;min-width:170px;background:var(--deep);border-radius:22px;padding:8px;flex-direction:column;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.subm:before{content:"";position:absolute;top:0;bottom:0;left:-14px;width:14px}
+.sub:hover>.subm,.sub.open>.subm{display:flex}
+.sub:hover>.subt{background:rgba(255,255,255,.12);color:var(--yellow)}
+.menubtn{display:none;width:44px;height:44px;border-radius:50%;border:2px solid #111;background:transparent;cursor:pointer;padding:0;align-items:center;justify-content:center;flex:none}
+.menubtn svg{width:22px;height:22px;stroke:#111;stroke-width:2.5;fill:none;stroke-linecap:round}
+@media(max-width:1020px){
+.menubtn{display:inline-flex}
+.pill.open{display:flex;flex-direction:column;gap:2px;position:fixed;left:14px;right:14px;top:78px;z-index:300;border-radius:26px;padding:10px;max-height:calc(100vh - 100px);overflow:auto;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.pill.open a{font-size:17px;padding:14px 18px}
+}
+@media(max-width:420px){.tbr .btn{padding:11px 14px;font-size:14px}}
+
 
 
 /* ---------- social ---------- */
@@ -135,7 +184,7 @@ h2{font-size:clamp(30px,4.6vw,54px)}
 .about h2 span{color:var(--teal)}
 .about .text p{margin-top:16px;color:var(--muted);font-size:18px}
 .about .text p:first-of-type{margin-top:22px}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
 .stat{border:2px solid var(--line);border-radius:24px;padding:20px 14px;text-align:center}
 .stat b{display:block;font-size:34px;font-weight:800}
 .stat span{color:var(--muted);font-size:14px}
@@ -205,6 +254,7 @@ h2{font-size:clamp(30px,4.6vw,54px)}
 .rc h3{font-size:22px}
 .rc p{color:var(--muted);font-size:15px;flex:1}
 .rc .btn{align-self:flex-start;margin-top:8px;padding:12px 22px}
+.bkgrid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}.rc.bk{padding:18px 18px 24px}.rc.bk .cov{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block;margin-bottom:6px;box-shadow:0 10px 26px rgba(11,37,36,.18)}.rc.bk .meta{margin:6px 0 10px}.rc.bk .det{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:7px;font-size:14px;color:var(--muted)}.rc.bk .det li{padding-left:22px;position:relative;line-height:1.4}.rc.bk .det li::before{content:"✓";position:absolute;left:0;color:#038178;font-weight:800}
 .rc.dl{background:var(--yellow);color:#111}
 .rc.dl p{color:#3a3a2b}
 .rc.dl .lv{background:#111;color:var(--yellow)}
@@ -358,6 +408,14 @@ h2{font-size:clamp(30px,4.6vw,54px)}
 .nc p{color:var(--muted);flex:1}
 .nc .btn{align-self:flex-start;margin-top:12px}
 
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:36px}
+.pr{background:var(--panel);border-radius:30px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.pr.pop{background:var(--deep);color:#fff}
+.pr h3{font-size:20px}
+.pr .num{font-size:36px;font-weight:800;letter-spacing:-.03em}
+.pr .num small{display:block;font-size:15px;font-weight:500;opacity:.7;letter-spacing:0;margin-top:2px}
+.pr p{opacity:.8;flex:1}
+.pr .btn{align-self:flex-start;margin-top:10px;padding:12px 18px;font-size:15px;max-width:100%}
 .note{margin-top:18px;color:var(--muted);font-size:14.5px}
 
 /* ---------- journey (dark) ---------- */
@@ -446,11 +504,9 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
     <nav class="pill" aria-label="Ana menü">
       <a href="#hakkimda">Hakkımda</a>
-      <a href="#programlar">Programlar</a>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Programlar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#program-temel">Temel İngilizce</a><a href="#program-konusma">Konuşma Pratiği</a><a href="#program-ielts">IELTS Hazırlık</a><a href="#program-is">İş İngilizcesi</a><a href="#program-cocuk">Çocuklar İçin İngilizce</a></div></div>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Kitaplar<i aria-hidden="true"> ▸</i></a><div class="subm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Workbook<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A1_Workbook.pdf" target="_blank" rel="noopener">A1</a><a href="A2_Workbook.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Workbook.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Workbook.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Workbook.pdf" target="_blank" rel="noopener">C1</a></div></div><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Speaking Book<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">C1</a></div></div></div></div><div class="sub"><a class="subt" href="#kitaplar" data-has="1">Hikâyeler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#kitaplar" data-tab="#tabs" data-lv="A1">A1</a><a href="#kitaplar" data-tab="#tabs" data-lv="A2">A2</a><a href="#kitaplar" data-tab="#tabs" data-lv="B1">B1</a><a href="#kitaplar" data-tab="#tabs" data-lv="B2">B2</a><a href="#kitaplar" data-tab="#tabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#aktiviteler" data-has="1">Aktiviteler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#aktiviteler" data-tab="#atabs" data-lv="A1">A1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="A2">A2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B1">B1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B2">B2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#oyunlar" data-has="1">Oyunlar<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#oyunlar" data-tab="#gaud" data-idx="0">Çocuklar (7–15 yaş)</a><a href="#oyunlar" data-tab="#gaud" data-idx="1">Yetişkinler (16+)</a></div></div></div></div>
       <a href="#ogretmenler">Öğretmenler</a>
-      <a href="#kitaplar">Hikâyeler</a>
-      <a href="#aktiviteler">Aktiviteler</a>
-      <a href="#oyunlar">Oyunlar</a>
       <a href="#konusmatesti">Konuşma testi</a>
       <a href="#sss">SSS</a>
     </nav>
@@ -491,7 +547,8 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
       <p>Her öğrenci için ayrı bir plan hazırlarım. Bazen hedef bir sınav olur, bazen iş toplantısında rahat konuşmak, bazen de seyahatte çekinmeden anlaşabilmek.</p>
       <div class="stats">
         <div class="stat"><b>8+</b><span>yıl deneyim</span></div>
-        <div class="stat"><b>A1–C1</b><span>tüm seviyeler</span></div>
+        <div class="stat"><b>A1–C2</b><span>tüm seviyeler</span></div>
+        <div class="stat"><b>45 dk</b><span>ders süresi</span></div>
       </div>
     </div>
     <div class="why">
@@ -500,7 +557,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
         <li>Dersler İngilizce ağırlıklı, gerektiğinde Türkçe açıklamalı</li>
         <li>Her dersten sonra tekrar notları ve ödev</li>
         <li>Düzenli ilerleme raporu</li>
-        <li>Tüm dersler online (Zoom, Google Meet)</li>
+        <li>Online (Zoom, Google Meet) veya yüz yüze</li>
         <li>Esnek saatler, haftada 1 ila 3 ders</li>
       </ul>
     </div>
@@ -518,11 +575,11 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <div class="carousel">
       <button class="nav-btn prev" type="button" aria-label="Önceki" id="prev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
       <div class="track" id="track" tabindex="0" aria-label="Programlar">
-        <article class="pcard"><div class="banner b-a"><small>English</small><b>Foundation</b><em>Program</em></div><span class="ptag">Sıfırdan başlayanlar</span><h3>Temel İngilizce</h3><p>Alfabeden itibaren dilbilgisi, kelime, dinleme ve konuşma. A1–B1.</p></article>
-        <article class="pcard"><div class="banner b-b"><small>English</small><b>Fluency</b><em>Program</em></div><span class="ptag">Akıcı konuşma</span><h3>Konuşma Pratiği</h3><p>Günlük hayat, seyahat ve sosyal ortamlar için çekingenliği yenen sohbet dersleri.</p></article>
-        <article class="pcard"><div class="banner b-c"><small>Comprehensive</small><b>IELTS</b><em>Program</em></div><span class="ptag">Yurt dışı ve burs</span><h3>IELTS Hazırlık</h3><p>Dört beceri için strateji, deneme sınavları ve tüm becerilerde birebir geri bildirim.</p></article>
-        <article class="pcard"><div class="banner b-e"><small>English for</small><b>Business</b><em>Program</em></div><span class="ptag">Kariyer için</span><h3>İş İngilizcesi</h3><p>Toplantı, sunum, e-posta ve mülakat. Kendi sektörünün kelimeleriyle çalışırız.</p></article>
-        <article class="pcard"><div class="banner b-f"><small>English for</small><b>Kids</b><em>Program</em></div><span class="ptag">7 – 15 yaş</span><h3>Çocuklar İçin İngilizce</h3><p>Oyun, hikâye ve şarkılarla eğlenceli, okul müfredatını destekleyen dersler.</p></article>
+        <article class="pcard"><div class="banner b-a"><small>English</small><b>Foundation</b><em>Program</em></div><span class="ptag">Sıfırdan başlayanlar</span><h3>Temel İngilizce</h3><p>Alfabeden itibaren dilbilgisi, kelime, dinleme ve konuşma. A1–C1.</p><a class="pmore" href="#program-temel">Detayları gör →</a></article>
+        <article class="pcard"><div class="banner b-b"><small>English</small><b>Fluency</b><em>Program</em></div><span class="ptag">Akıcı konuşma</span><h3>Konuşma Pratiği</h3><p>Günlük hayat, seyahat ve sosyal ortamlar için çekingenliği yenen sohbet dersleri.</p><a class="pmore" href="#program-konusma">Detayları gör →</a></article>
+        <article class="pcard"><div class="banner b-c"><small>Comprehensive</small><b>IELTS</b><em>Program</em></div><span class="ptag">Yurt dışı ve burs</span><h3>IELTS Hazırlık</h3><p>Dört beceri için strateji, deneme sınavları, birebir yazma ve konuşma geri bildirimi.</p><a class="pmore" href="#program-ielts">Detayları gör →</a></article>
+        <article class="pcard"><div class="banner b-e"><small>English for</small><b>Business</b><em>Program</em></div><span class="ptag">Kariyer için</span><h3>İş İngilizcesi</h3><p>Toplantı, sunum, e-posta ve mülakat. Kendi sektörünün kelimeleriyle çalışırız.</p><a class="pmore" href="#program-is">Detayları gör →</a></article>
+        <article class="pcard"><div class="banner b-f"><small>English for</small><b>Kids</b><em>Program</em></div><span class="ptag">7 – 15 yaş</span><h3>Çocuklar İçin İngilizce</h3><p>Oyun, hikâye ve şarkılarla eğlenceli, okul müfredatını destekleyen dersler.</p><a class="pmore" href="#program-cocuk">Detayları gör →</a></article>
       </div>
       <button class="nav-btn next" type="button" aria-label="Sonraki" id="next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
@@ -604,7 +661,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <div class="faq">
       <div class="kicker">Sık sorulan sorular</div>
       <h2 style="margin-bottom:28px">Aklındakileri cevaplayalım</h2>
-      <details><summary>Dersler hangi platformda yapılıyor?</summary><p>Tüm derslerimiz online: Zoom ya da Google Meet kullanıyorum. Türkiye'nin neresinde olursan ol katılabilirsin.</p></details>
+      <details><summary>Dersler hangi platformda yapılıyor?</summary><p>Online derslerde Zoom ya da Google Meet kullanıyorum. Şehrimde yüz yüze ders de mümkün.</p></details>
       <details><summary>Hiç İngilizce bilmiyorum, başlayabilir miyim?</summary><p>Elbette. A1 seviyesinden başlayan öğrenciler için alfabeden itibaren sabırlı ve adım adım bir program hazırlarım.</p></details>
       <details><summary>Haftada kaç ders almalıyım?</summary><p>Çoğu öğrenci için haftada 2 ders ideal. Sınavın yakınsa 3 veya daha fazlası olabilir.</p></details>
       <details><summary>Dersi iptal edebilir miyim?</summary><p>Dersten en az 12 saat önce haber verirsen ücretsiz olarak yeni bir saat belirleriz.</p></details>
@@ -626,11 +683,12 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     </div>
     <form id="form">
       <label for="ad">Adın<input id="ad" required autocomplete="name"></label>
+       <label for="tel">Telefon numaran<input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="+90 5xx xxx xx xx" required></label>
       <label for="hedef">Hedefin
         <select id="hedef"><option>Genel İngilizce</option><option>Konuşma pratiği</option><option>IELTS</option><option>İş İngilizcesi</option><option>Çocuğum için</option></select>
       </label>
       <label for="sev">Seviyen
-        <select id="sev"><option>Bilmiyorum</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select>
+        <select id="sev"><option>Bilmiyorum</option><option>A0</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select>
       </label>
       <fieldset class="pick" id="saatGrp"><legend>Uygun günler</legend><div class="chips2"><label class="dchip"><input type="checkbox" name="gun" value="Pazartesi"><span>Pazartesi</span></label><label class="dchip"><input type="checkbox" name="gun" value="Salı"><span>Salı</span></label><label class="dchip"><input type="checkbox" name="gun" value="Çarşamba"><span>Çarşamba</span></label><label class="dchip"><input type="checkbox" name="gun" value="Perşembe"><span>Perşembe</span></label><label class="dchip"><input type="checkbox" name="gun" value="Cuma"><span>Cuma</span></label><label class="dchip"><input type="checkbox" name="gun" value="Cumartesi"><span>Cumartesi</span></label></div></fieldset>
       <fieldset class="pick"><legend>Uygun saatler</legend><div class="chips2"><label class="dchip"><input type="checkbox" name="zaman" value="Sabah (09:00–12:00)"><span>Sabah <small>09:00–12:00</small></span></label><label class="dchip"><input type="checkbox" name="zaman" value="Öğleden sonra (12:00–17:00)"><span>Öğleden sonra <small>12:00–17:00</small></span></label><label class="dchip"><input type="checkbox" name="zaman" value="Akşam (17:00–21:00)"><span>Akşam <small>17:00–21:00</small></span></label></div></fieldset>
@@ -648,14 +706,64 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
 
 </div><!-- /homeView -->
 
+<div id="progView" hidden>
+<section class="panel lib-hero">
+  <div class="topbar">
+    <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
+    <nav class="pill" aria-label="Menü">
+      <a href="#top">Ana sayfa</a>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Programlar<i aria-hidden="true"> ▾</i></button><div class="ddm"><a href="#program-temel">Temel İngilizce</a><a href="#program-konusma">Konuşma Pratiği</a><a href="#program-ielts">IELTS Hazırlık</a><a href="#program-is">İş İngilizcesi</a><a href="#program-cocuk">Çocuklar İçin İngilizce</a></div></div>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Kitaplar<i aria-hidden="true"> ▸</i></a><div class="subm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Workbook<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A1_Workbook.pdf" target="_blank" rel="noopener">A1</a><a href="A2_Workbook.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Workbook.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Workbook.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Workbook.pdf" target="_blank" rel="noopener">C1</a></div></div><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Speaking Book<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">C1</a></div></div></div></div><div class="sub"><a class="subt" href="#kitaplar" data-has="1">Hikâyeler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#kitaplar" data-tab="#tabs" data-lv="A1">A1</a><a href="#kitaplar" data-tab="#tabs" data-lv="A2">A2</a><a href="#kitaplar" data-tab="#tabs" data-lv="B1">B1</a><a href="#kitaplar" data-tab="#tabs" data-lv="B2">B2</a><a href="#kitaplar" data-tab="#tabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#aktiviteler" data-has="1">Aktiviteler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#aktiviteler" data-tab="#atabs" data-lv="A1">A1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="A2">A2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B1">B1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B2">B2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#oyunlar" data-has="1">Oyunlar<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#oyunlar" data-tab="#gaud" data-idx="0">Çocuklar (7–15 yaş)</a><a href="#oyunlar" data-tab="#gaud" data-idx="1">Yetişkinler (16+)</a></div></div></div></div>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <span class="tbr"><a class="btn" href="#top">← Ana sayfa</a><button type="button" class="langbtn" aria-label="Language">EN</button></span>
+  </div>
+  <div class="lib-text">
+    <p class="ptag2" id="pgTag"></p>
+    <h1 id="pgTitle"></h1>
+    <p id="pgLead"></p>
+  </div>
+</section>
+<section class="panel reading" style="margin-top:16px">
+  <div class="inner" id="pgBody"></div>
+</section>
+</div><!-- /progView -->
+
+<div id="bookView" hidden>
+<section class="panel lib-hero">
+  <div class="topbar">
+    <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
+    <nav class="pill" aria-label="Menü">
+      <a href="#top">Ana sayfa</a>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Kitaplar<i aria-hidden="true"> ▸</i></a><div class="subm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Workbook<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A1_Workbook.pdf" target="_blank" rel="noopener">A1</a><a href="A2_Workbook.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Workbook.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Workbook.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Workbook.pdf" target="_blank" rel="noopener">C1</a></div></div><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Speaking Book<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">C1</a></div></div></div></div><div class="sub"><a class="subt" href="#kitaplar" data-has="1">Hikâyeler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#kitaplar" data-tab="#tabs" data-lv="A1">A1</a><a href="#kitaplar" data-tab="#tabs" data-lv="A2">A2</a><a href="#kitaplar" data-tab="#tabs" data-lv="B1">B1</a><a href="#kitaplar" data-tab="#tabs" data-lv="B2">B2</a><a href="#kitaplar" data-tab="#tabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#aktiviteler" data-has="1">Aktiviteler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#aktiviteler" data-tab="#atabs" data-lv="A1">A1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="A2">A2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B1">B1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B2">B2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#oyunlar" data-has="1">Oyunlar<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#oyunlar" data-tab="#gaud" data-idx="0">Çocuklar (7–15 yaş)</a><a href="#oyunlar" data-tab="#gaud" data-idx="1">Yetişkinler (16+)</a></div></div></div></div>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <span class="tbr"><a class="btn" href="#top">← Ana sayfa</a><button type="button" class="langbtn" aria-label="Language">EN</button></span>
+  </div>
+  <div class="lib-text">
+    <h1>Kitaplar</h1>
+    <p>Seviyene uygun çalışma kitaplarını ve konuşma programlarını ücretsiz aç, indir ve yazdır.</p>
+  </div>
+</section>
+<section class="panel reading" style="margin-top:16px">
+  <div class="inner">
+    <div class="kicker">Ücretsiz PDF kitaplar</div>
+    <h2>Seviyeni seç, kitabı aç</h2>
+    <h3 style="margin:28px 0 0">Çalışma kitapları (Workbook)</h3>
+    <div class="rgrid bkgrid"><article class="rc bk"><img class="cov" src="img/covers/A1_Workbook.png" alt="A1 Workbook kapağı" width="1200" height="1600" loading="lazy"><div><span class="lv">A1</span><h3>A1 Workbook</h3><p>Üniteler, okuma parçaları, gramer, alıştırmalar ve cevap anahtarı.</p><div class="meta"><span>Başlangıç</span> · <span>71 sayfa · PDF</span></div><ul class="det"><li>12 hikâye, gramer Türkçe açıklamalı</li><li>12 sesli hikâye + 12 animasyonlu gramer videosu</li><li>150 kelime, örnek cümlelerle</li><li>6 yönlendirmeli yazma görevi</li><li>40 soruluk mini test ve cevap anahtarı</li></ul></div><a class="btn" href="A1_Workbook.pdf" target="_blank" rel="noopener">PDF'i aç</a></article><article class="rc bk"><img class="cov" src="img/covers/A2_Workbook.png" alt="A2 Workbook kapağı" width="1200" height="1600" loading="lazy"><div><span class="lv">A2</span><h3>A2 Workbook</h3><p>Üniteler, okuma parçaları, gramer, alıştırmalar ve cevap anahtarı.</p><div class="meta"><span>Temel</span> · <span>86 sayfa · PDF</span></div><ul class="det"><li>10 hikâye + 10 okuma parçası</li><li>10 konuşma etkinliği: rol yapma, diyalog, gerçek hayat</li><li>30 ses dosyası + 10 animasyonlu gramer videosu</li><li>120 kelime ve 6 yazma görevi</li><li>40 soruluk mini test ve cevap anahtarı</li></ul></div><a class="btn" href="A2_Workbook.pdf" target="_blank" rel="noopener">PDF'i aç</a></article><article class="rc bk"><img class="cov" src="img/covers/B1_Workbook.png" alt="B1 Workbook kapağı" width="1200" height="1600" loading="lazy"><div><span class="lv">B1</span><h3>B1 Workbook</h3><p>Üniteler, okuma parçaları, gramer, alıştırmalar ve cevap anahtarı.</p><div class="meta"><span>Orta</span> · <span>86 sayfa · PDF</span></div><ul class="det"><li>10 hikâye + 10 okuma parçası</li><li>10 konuşma etkinliği: rol yapma, diyalog, gerçek hayat</li><li>30 ses dosyası + 10 animasyonlu gramer videosu</li><li>120 kelime ve 6 yazma görevi</li><li>40 soruluk mini test ve cevap anahtarı</li></ul></div><a class="btn" href="B1_Workbook.pdf" target="_blank" rel="noopener">PDF'i aç</a></article><article class="rc bk"><img class="cov" src="img/covers/B2_Workbook.png" alt="B2 Workbook kapağı" width="1200" height="1600" loading="lazy"><div><span class="lv">B2</span><h3>B2 Workbook</h3><p>Üniteler, okuma parçaları, gramer, alıştırmalar ve cevap anahtarı.</p><div class="meta"><span>Orta üstü</span> · <span>92 sayfa · PDF</span></div><ul class="det"><li>10 hikâye + 10 okuma parçası</li><li>10 konuşma etkinliği: rol yapma, diyalog, gerçek hayat</li><li>30 ses dosyası + 10 animasyonlu gramer videosu</li><li>120 kelime ve 6 yazma görevi</li><li>40 soruluk mini test ve cevap anahtarı</li></ul></div><a class="btn" href="B2_Workbook.pdf" target="_blank" rel="noopener">PDF'i aç</a></article><article class="rc bk"><img class="cov" src="img/covers/C1_Workbook.png" alt="C1 Workbook kapağı" width="1200" height="1600" loading="lazy"><div><span class="lv">C1</span><h3>C1 Workbook</h3><p>Üniteler, okuma parçaları, gramer, alıştırmalar ve cevap anahtarı.</p><div class="meta"><span>İleri</span> · <span>98 sayfa · PDF</span></div><ul class="det"><li>10 hikâye + 10 okuma parçası</li><li>10 konuşma etkinliği: rol yapma, diyalog, gerçek hayat</li><li>30 ses dosyası + 10 animasyonlu gramer videosu</li><li>120 kelime ve 6 yazma görevi</li><li>40 soruluk mini test ve cevap anahtarı</li></ul></div><a class="btn" href="C1_Workbook.pdf" target="_blank" rel="noopener">PDF'i aç</a></article></div>
+    <h3 style="margin:36px 0 0">Konuşma programları (Speaking Program)</h3>
+    <div class="rgrid bkgrid"><article class="rc bk"><img class="cov" src="img/covers/A2_Speaking_Program.png" alt="A2 Speaking Program kapağı" width="1200" height="1600" loading="lazy"><div><span class="lv">A2</span><h3>A2 Speaking Program</h3><p>Haftalık konuşma planı, diyaloglar ve gerçek hayat görevleri.</p><div class="meta"><span>Temel</span> · <span>26 sayfa · PDF</span></div><ul class="det"><li>10 haftalık konuşma ünitesi</li><li>10 sesli diyalog · 10 rol yapma</li><li>10 gerçek hayat durumu</li><li>Günlük 15 dakikalık rutin ve kendini değerlendirme</li><li>Puanlama tablolu final konuşma testi</li></ul></div><a class="btn" href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">PDF'i aç</a></article><article class="rc bk"><img class="cov" src="img/covers/B1_Speaking_Program.png" alt="B1 Speaking Program kapağı" width="1200" height="1600" loading="lazy"><div><span class="lv">B1</span><h3>B1 Speaking Program</h3><p>Haftalık konuşma planı, diyaloglar ve gerçek hayat görevleri.</p><div class="meta"><span>Orta</span> · <span>26 sayfa · PDF</span></div><ul class="det"><li>10 haftalık konuşma ünitesi</li><li>10 sesli diyalog · 10 rol yapma</li><li>10 gerçek hayat durumu</li><li>Günlük 15 dakikalık rutin ve kendini değerlendirme</li><li>Puanlama tablolu final konuşma testi</li></ul></div><a class="btn" href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">PDF'i aç</a></article><article class="rc bk"><img class="cov" src="img/covers/B2_Speaking_Program.png" alt="B2 Speaking Program kapağı" width="1200" height="1600" loading="lazy"><div><span class="lv">B2</span><h3>B2 Speaking Program</h3><p>Haftalık konuşma planı, diyaloglar ve gerçek hayat görevleri.</p><div class="meta"><span>Orta üstü</span> · <span>26 sayfa · PDF</span></div><ul class="det"><li>10 haftalık konuşma ünitesi</li><li>10 sesli diyalog · 10 rol yapma</li><li>10 gerçek hayat durumu</li><li>Günlük 15 dakikalık rutin ve kendini değerlendirme</li><li>Puanlama tablolu final konuşma testi</li></ul></div><a class="btn" href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">PDF'i aç</a></article><article class="rc bk"><img class="cov" src="img/covers/C1_Speaking_Program.png" alt="C1 Speaking Program kapağı" width="1200" height="1600" loading="lazy"><div><span class="lv">C1</span><h3>C1 Speaking Program</h3><p>Haftalık konuşma planı, diyaloglar ve gerçek hayat görevleri.</p><div class="meta"><span>İleri</span> · <span>26 sayfa · PDF</span></div><ul class="det"><li>10 haftalık konuşma ünitesi</li><li>10 sesli diyalog · 10 rol yapma</li><li>10 gerçek hayat durumu</li><li>Günlük 15 dakikalık rutin ve kendini değerlendirme</li><li>Puanlama tablolu final konuşma testi</li></ul></div><a class="btn" href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">PDF'i aç</a></article></div>
+  </div>
+</section>
+</div><!-- /bookView -->
+
 <div id="libView" hidden>
 <section class="panel lib-hero">
   <div class="topbar">
     <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
     <nav class="pill" aria-label="Menü">
       <a href="#top">Ana sayfa</a>
-      <a href="#aktiviteler">Aktiviteler</a>
-      <a href="#oyunlar">Oyunlar</a>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Kitaplar<i aria-hidden="true"> ▸</i></a><div class="subm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Workbook<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A1_Workbook.pdf" target="_blank" rel="noopener">A1</a><a href="A2_Workbook.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Workbook.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Workbook.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Workbook.pdf" target="_blank" rel="noopener">C1</a></div></div><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Speaking Book<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">C1</a></div></div></div></div><div class="sub"><a class="subt" href="#kitaplar" data-has="1">Hikâyeler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#kitaplar" data-tab="#tabs" data-lv="A1">A1</a><a href="#kitaplar" data-tab="#tabs" data-lv="A2">A2</a><a href="#kitaplar" data-tab="#tabs" data-lv="B1">B1</a><a href="#kitaplar" data-tab="#tabs" data-lv="B2">B2</a><a href="#kitaplar" data-tab="#tabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#aktiviteler" data-has="1">Aktiviteler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#aktiviteler" data-tab="#atabs" data-lv="A1">A1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="A2">A2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B1">B1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B2">B2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#oyunlar" data-has="1">Oyunlar<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#oyunlar" data-tab="#gaud" data-idx="0">Çocuklar (7–15 yaş)</a><a href="#oyunlar" data-tab="#gaud" data-idx="1">Yetişkinler (16+)</a></div></div></div></div>
       <a href="#iletisim">İletişim</a>
     </nav>
     <span class="tbr"><a class="btn" href="#top">← Ana sayfa</a><button type="button" class="langbtn" aria-label="Language">EN</button></span>
@@ -685,8 +793,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
     <nav class="pill" aria-label="Menü">
       <a href="#top">Ana sayfa</a>
-      <a href="#kitaplar">Hikâyeler</a>
-      <a href="#oyunlar">Oyunlar</a>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Kitaplar<i aria-hidden="true"> ▸</i></a><div class="subm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Workbook<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A1_Workbook.pdf" target="_blank" rel="noopener">A1</a><a href="A2_Workbook.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Workbook.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Workbook.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Workbook.pdf" target="_blank" rel="noopener">C1</a></div></div><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Speaking Book<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">C1</a></div></div></div></div><div class="sub"><a class="subt" href="#kitaplar" data-has="1">Hikâyeler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#kitaplar" data-tab="#tabs" data-lv="A1">A1</a><a href="#kitaplar" data-tab="#tabs" data-lv="A2">A2</a><a href="#kitaplar" data-tab="#tabs" data-lv="B1">B1</a><a href="#kitaplar" data-tab="#tabs" data-lv="B2">B2</a><a href="#kitaplar" data-tab="#tabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#aktiviteler" data-has="1">Aktiviteler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#aktiviteler" data-tab="#atabs" data-lv="A1">A1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="A2">A2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B1">B1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B2">B2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#oyunlar" data-has="1">Oyunlar<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#oyunlar" data-tab="#gaud" data-idx="0">Çocuklar (7–15 yaş)</a><a href="#oyunlar" data-tab="#gaud" data-idx="1">Yetişkinler (16+)</a></div></div></div></div>
       <a href="#iletisim">İletişim</a>
     </nav>
     <span class="tbr"><a class="btn" href="#top">← Ana sayfa</a><button type="button" class="langbtn" aria-label="Language">EN</button></span>
@@ -714,8 +821,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     <a class="logo" href="#top" aria-label="Ana sayfa"><i>AR</i><span>Abdullah4English</span></a>
     <nav class="pill" aria-label="Menü">
       <a href="#top">Ana sayfa</a>
-      <a href="#kitaplar">Hikâyeler</a>
-      <a href="#aktiviteler">Aktiviteler</a>
+      <div class="dd"><button type="button" class="ddb" aria-haspopup="true" aria-expanded="false">Ücretsiz Kaynaklar<i aria-hidden="true"> ▾</i></button><div class="ddm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Kitaplar<i aria-hidden="true"> ▸</i></a><div class="subm"><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Workbook<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A1_Workbook.pdf" target="_blank" rel="noopener">A1</a><a href="A2_Workbook.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Workbook.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Workbook.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Workbook.pdf" target="_blank" rel="noopener">C1</a></div></div><div class="sub"><a class="subt" href="#pdfkitaplar" data-has="1">Speaking Book<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="A2_Speaking_Program.pdf" target="_blank" rel="noopener">A2</a><a href="B1_Speaking_Program.pdf" target="_blank" rel="noopener">B1</a><a href="B2_Speaking_Program.pdf" target="_blank" rel="noopener">B2</a><a href="C1_Speaking_Program.pdf" target="_blank" rel="noopener">C1</a></div></div></div></div><div class="sub"><a class="subt" href="#kitaplar" data-has="1">Hikâyeler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#kitaplar" data-tab="#tabs" data-lv="A1">A1</a><a href="#kitaplar" data-tab="#tabs" data-lv="A2">A2</a><a href="#kitaplar" data-tab="#tabs" data-lv="B1">B1</a><a href="#kitaplar" data-tab="#tabs" data-lv="B2">B2</a><a href="#kitaplar" data-tab="#tabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#aktiviteler" data-has="1">Aktiviteler<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#aktiviteler" data-tab="#atabs" data-lv="A1">A1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="A2">A2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B1">B1</a><a href="#aktiviteler" data-tab="#atabs" data-lv="B2">B2</a><a href="#aktiviteler" data-tab="#atabs" data-lv="C1">C1</a></div></div><div class="sub"><a class="subt" href="#oyunlar" data-has="1">Oyunlar<i aria-hidden="true"> ▸</i></a><div class="subm"><a href="#oyunlar" data-tab="#gaud" data-idx="0">Çocuklar (7–15 yaş)</a><a href="#oyunlar" data-tab="#gaud" data-idx="1">Yetişkinler (16+)</a></div></div></div></div>
       <a href="#iletisim">İletişim</a>
     </nav>
     <span class="tbr"><a class="btn" href="#top">← Ana sayfa</a><button type="button" class="langbtn" aria-label="Language">EN</button></span>
@@ -764,6 +870,8 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
 </div>
 
 <script>
+if(!window.claude){window.claude={use:function(){return Promise.resolve(null);}};}
+
 (function(){
   /* carousel */
   var tr=document.getElementById('track'),dots=document.getElementById('dots'),cards=tr.children,N=cards.length;
@@ -817,8 +925,8 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
   [].forEach.call(document.querySelectorAll('input[name=gun],input[name=zaman]'),function(x){x.addEventListener('change',pickSaat);});
   document.getElementById('form').addEventListener('submit',function(e){
     e.preventDefault();
-    if(window.arLang==='en'){var T=window.arT;t.value='Hello Abdullah, I am '+document.getElementById('ad').value+'. My goal: '+T(document.getElementById('hedef').value)+'. My level: '+T(document.getElementById('sev').value)+'. My available times: '+(document.getElementById('saat').value?document.getElementById('saat').value.split(' · ').map(function(p){return p.split(', ').map(T).join(', ');}).join(' · '):'not specified')+'. I would like a free trial lesson.'+(document.getElementById('not').value.trim()?' My note: '+document.getElementById('not').value.trim():'');out.hidden=false;t.focus();return;}
-    t.value='Merhaba Abdullah Hocam, ben '+document.getElementById('ad').value+'. Hedefim: '+document.getElementById('hedef').value+'. Seviyem: '+document.getElementById('sev').value+'. Uygun zamanlarım: '+(document.getElementById('saat').value||'belirtmedim')+'. Ücretsiz deneme dersi almak istiyorum.'+(document.getElementById('not').value.trim()?' Notum: '+document.getElementById('not').value.trim():'');
+    if(window.arLang==='en'){var T=window.arT;t.value='Hello Abdullah, I am '+document.getElementById('ad').value+' (Phone: '+document.getElementById('tel').value+'). My goal: '+T(document.getElementById('hedef').value)+'. My level: '+T(document.getElementById('sev').value)+'. My available times: '+(document.getElementById('saat').value?document.getElementById('saat').value.split(' · ').map(function(p){return p.split(', ').map(T).join(', ');}).join(' · '):'not specified')+'. I would like a free trial lesson.'+(document.getElementById('not').value.trim()?' My note: '+document.getElementById('not').value.trim():'');out.hidden=false;t.focus();return;}
+    t.value='Merhaba Abdullah Hocam, ben '+document.getElementById('ad').value+' (Telefon: '+document.getElementById('tel').value+'). Hedefim: '+document.getElementById('hedef').value+'. Seviyem: '+document.getElementById('sev').value+'. Uygun zamanlarım: '+(document.getElementById('saat').value||'belirtmedim')+'. Ücretsiz deneme dersi almak istiyorum.'+(document.getElementById('not').value.trim()?' Notum: '+document.getElementById('not').value.trim():'');
     out.hidden=false;t.focus();
   });
   document.getElementById('copy').addEventListener('click',function(){
@@ -828,14 +936,95 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
 
 
 
+  /* dropdown */
+  (function(){
+    [].forEach.call(document.querySelectorAll('.dd'),function(d){
+      var b=d.querySelector('.ddb');
+      function close(){d.classList.remove('open');b.setAttribute('aria-expanded','false');}
+      b.addEventListener('click',function(e){e.stopPropagation();var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+      d.addEventListener('mouseenter',function(){if(window.innerWidth>1020){d.classList.add('open');}});
+      d.addEventListener('mouseleave',close);
+      d.addEventListener('click',function(e){if(!e.defaultPrevented&&e.target.closest('.ddm a'))close();});
+      document.addEventListener('click',function(e){if(!d.contains(e.target))close();});
+      window.addEventListener('hashchange',close);
+    });
+  })();
+
+
+  /* nested menu */
+  (function(){
+    function pick(a){
+      var c=document.querySelector(a.getAttribute('data-tab'));if(!c)return;
+      var bs=c.querySelectorAll('button'),lv=a.getAttribute('data-lv'),idx=a.getAttribute('data-idx'),t=null;
+      if(lv){[].forEach.call(bs,function(b){if(b.firstChild&&b.firstChild.textContent.trim()===lv)t=b;});}
+      else if(idx!=null)t=bs[+idx];
+      if(t)t.click();
+    }
+    [].forEach.call(document.querySelectorAll('.subm a[data-tab]'),function(a){
+      a.addEventListener('click',function(){setTimeout(function(){pick(a);},60);});
+    });
+    [].forEach.call(document.querySelectorAll('.subt'),function(a){
+      a.addEventListener('click',function(e){
+        if(window.innerWidth<=1020){e.preventDefault();var p=a.parentNode,o=p.classList.contains('open');
+          [].forEach.call(p.parentNode.children,function(x){x.classList&&x.classList.remove('open');});
+          if(!o)p.classList.add('open');}
+      });
+    });
+  })();
+
+  /* mobile menu */
+  (function(){
+    [].forEach.call(document.querySelectorAll('.topbar'),function(tb){
+      var nav=tb.querySelector('nav.pill'),tbr=tb.querySelector('.tbr');if(!nav||!tbr)return;
+      var b=document.createElement('button');b.type='button';b.className='menubtn';b.setAttribute('aria-label','Menü');b.setAttribute('aria-expanded','false');
+      b.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+      tbr.appendChild(b);
+      function close(){nav.classList.remove('open');b.setAttribute('aria-expanded','false');}
+      b.addEventListener('click',function(e){e.stopPropagation();var o=nav.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+      nav.addEventListener('click',function(e){if(!e.defaultPrevented&&e.target.closest('a'))close();});
+      document.addEventListener('click',function(e){if(!nav.contains(e.target))close();});
+      window.addEventListener('hashchange',close);window.addEventListener('resize',close);
+    });
+  })();
+
+  /* program pages */
+  (function(){
+    var D={"P": {"temel": {"tr": {"t": "Temel İngilizce", "tag": "Sıfırdan başlayanlar · A1–C1", "lead": "İngilizceye alfabeden başlayıp ileri seviyeye (C1) kadar, sabırlı ve adım adım ilerleyen bir program.", "who": ["İngilizceye hiç başlamamış ya da yıllar önce bırakmış olanlar", "Okulda öğrenip konuşamadığını düşünenler", "Temelini sağlamlaştırıp sonraki seviyeye geçmek isteyenler"], "learn": [["Dilbilgisi", "Zamanlar, cümle kurma ve en sık yapılan hatalar basit örneklerle."], ["Kelime", "Günlük hayatta gerçekten kullanılan kelimeler ve kalıplar."], ["Dinleme", "Yavaştan normale doğru seviyene uygun dinleme çalışmaları."], ["Konuşma", "Dersin her bölümünde kısa konuşma pratiği; Türkçe destek gerektiğinde var."]], "how": ["Ücretsiz deneme dersinde seviyeni belirleriz.", "Hedefine göre haftalık plan hazırlanır.", "Her derste yeni konu, tekrar ve kısa konuşma bulunur.", "Ders sonunda ödev ve çalışma kaynakları gönderilir."], "fit": "Seviyeler: A1’den C1’e (A1, A2, B1, B2, C1). Birebir ya da küçük grup seçeneği vardır."}, "en": {"t": "Foundation English", "tag": "For beginners · A1–C1", "lead": "A patient, step-by-step program that takes you from the alphabet all the way to advanced English (C1).", "who": ["People who have never started English or stopped years ago", "Those who studied at school but feel they cannot speak", "Learners who want a solid base before moving up"], "learn": [["Grammar", "Tenses, building sentences and the most common mistakes, with simple examples."], ["Vocabulary", "Words and phrases you really use in daily life."], ["Listening", "Listening practice that matches your level, from slow to natural speed."], ["Speaking", "Short speaking practice in every part of the lesson, with Turkish support when needed."]], "how": ["We find your level in the free trial lesson.", "A weekly plan is prepared around your goal.", "Every lesson has a new topic, review and short speaking.", "Homework and study materials are sent after class."], "fit": "Levels: A1 to C1 (A1, A2, B1, B2, C1). One-to-one or small group."}}, "konusma": {"tr": {"t": "Konuşma Pratiği", "tag": "Akıcı konuşma", "lead": "Çekingenliği yenmek ve bildiğini konuşmaya dökmek için hazırlanan sohbet ağırlıklı bir program. Derste en çok sen konuşursun.", "who": ["Dilbilgisini bilip konuşurken takılanlar", "Seyahat, sosyal ortam veya iş için akıcılık isteyenler", "Düzenli konuşma alışkanlığı kazanmak isteyenler"], "learn": [["Günlük sohbet", "Kendini tanıtma, alışveriş, yol tarif etme, restoran ve benzeri durumlar."], ["Akıcılık", "Düşünmeden cümle kurmayı sağlayan tekrar ve hız çalışmaları."], ["Telaffuz", "Anlaşılır konuşmak için vurgu ve sesler üzerine geri bildirim."], ["Gerçek hayat görevleri", "Dersten sonra uygulayacağın küçük konuşma görevleri."]], "how": ["Konuşma seviyeni kısa bir sohbetle belirleriz.", "Her ders bir konu etrafında diyalog ve serbest konuşmadan oluşur.", "Hatalar konuşmanı bölmeden not alınır, ders sonunda birlikte düzeltilir.", "Aylık kısa değerlendirmeyle gelişimin takip edilir."], "fit": "A2 ve üzeri seviyeler için uygundur. Birebir veya en fazla 4 kişilik küçük grup (ayda 16 ders, 60 dk)."}, "en": {"t": "Speaking Practice", "tag": "Fluent speaking", "lead": "A conversation-focused program to overcome shyness and turn what you know into speech. You do most of the talking.", "who": ["People who know grammar but get stuck when speaking", "Learners who want fluency for travel, social life or work", "Anyone who wants a regular speaking habit"], "learn": [["Everyday conversation", "Introducing yourself, shopping, directions, restaurants and similar situations."], ["Fluency", "Repetition and speed practice that helps you build sentences without overthinking."], ["Pronunciation", "Feedback on stress and sounds so you are easy to understand."], ["Real-life tasks", "Small speaking tasks to try after the lesson."]], "how": ["We check your speaking level in a short chat.", "Each lesson is built around a topic, with dialogue and free speaking.", "Mistakes are noted without interrupting you and corrected together at the end.", "A short monthly review tracks your progress."], "fit": "Suitable for A2 and above. One-to-one or a small group of up to 4 (16 lessons a month, 60 min)."}}, "ielts": {"tr": {"t": "IELTS Hazırlık", "tag": "Yurt dışı ve burs", "lead": "IELTS’in dört becerisi (dinleme, okuma, yazma, konuşma) için strateji, deneme sınavları ve birebir geri bildirimle hazırlık.", "who": ["Yurt dışı eğitim, burs veya göç başvurusu için IELTS alacaklar", "Hedef puanı olup nasıl çalışacağını bilmeyenler", "Yazma ve konuşmada geri bildirim almak isteyenler"], "learn": [["Dinleme ve okuma", "Soru tipleri, zaman yönetimi ve sık yapılan hatalar."], ["Yazma", "Task 1 ve Task 2 için yapı, kelime ve birebir yazılı geri bildirim."], ["Konuşma", "Üç bölümlü konuşma sınavı için pratik ve geri bildirim."], ["Deneme sınavları", "Gerçek sınava benzer denemeler ve sonuçların analizi."]], "how": ["Seviyeni ve hedef puanını belirleriz.", "Eksik becerilere göre çalışma planı hazırlanır.", "Düzenli deneme sınavlarıyla ilerleme ölçülür.", "Sınava yakın tekrar ve strateji dersleri yapılır."], "fit": "Genellikle B1 ve üzeri seviye önerilir. Puan garantisi verilmez; plan senin hedefine ve çalışmana göre ilerler."}, "en": {"t": "IELTS Preparation", "tag": "Study abroad and scholarships", "lead": "Preparation for all four IELTS skills (listening, reading, writing, speaking) with strategy, mock tests and one-to-one feedback.", "who": ["Those taking IELTS for study abroad, scholarships or migration", "Learners with a target score who do not know how to prepare", "People who want feedback on writing and speaking"], "learn": [["Listening and reading", "Question types, time management and common mistakes."], ["Writing", "Structure and vocabulary for Task 1 and Task 2, with one-to-one written feedback."], ["Speaking", "Practice and feedback for the three-part speaking test."], ["Mock tests", "Exam-style practice tests and analysis of your results."]], "how": ["We set your level and target score.", "A study plan is built around your weakest skills.", "Regular mock tests measure progress.", "Review and strategy lessons close to the exam date."], "fit": "Usually recommended from B1 upwards. No score is guaranteed; the plan follows your goal and your effort."}}, "is": {"tr": {"t": "İş İngilizcesi", "tag": "Kariyer için", "lead": "Toplantı, sunum, e-posta ve mülakat gibi iş hayatındaki durumlar için, kendi sektörünün kelimeleriyle çalışılan program.", "who": ["Yabancı müşteri veya ekiplerle çalışanlar", "İş görüşmesine hazırlananlar", "Kariyerinde İngilizceyle bir üst basamağa çıkmak isteyenler"], "learn": [["Toplantılar", "Fikir söylemek, katılmak, katılmamak ve toplantıyı yönetmek."], ["Sunum", "Giriş, akış ve soru cevap için kalıplar ve pratik."], ["E-posta ve yazışma", "Net, kibar ve profesyonel e-posta yazma."], ["Mülakat", "Sık sorulan sorulara hazırlık ve kendini anlatma pratiği."]], "how": ["İşini ve ihtiyaçlarını konuşarak başlarız.", "Kendi sektöründen metin ve senaryolarla çalışılır.", "Gerçek e-postalarını ve sunumlarını derste birlikte düzeltiriz.", "Hedefe göre plan zamanla güncellenir."], "fit": "A2–B1 ve üzeri seviyeler için uygundur. Ders saatleri çalışma düzenine göre esnek planlanır."}, "en": {"t": "Business English", "tag": "For your career", "lead": "A program for real work situations such as meetings, presentations, emails and interviews, using the vocabulary of your own field.", "who": ["People who work with foreign clients or teams", "Those preparing for a job interview", "Professionals who want to move up with English"], "learn": [["Meetings", "Giving opinions, agreeing, disagreeing and leading a meeting."], ["Presentations", "Phrases and practice for the opening, flow and Q&A."], ["Emails and writing", "Writing clear, polite and professional emails."], ["Interviews", "Preparing for common questions and practicing how to talk about yourself."]], "how": ["We start by talking about your job and needs.", "You work with texts and scenarios from your own field.", "Your real emails and presentations are improved together in class.", "The plan is updated over time to match your goal."], "fit": "Suitable from A2–B1 upwards. Lesson times are planned flexibly around your work schedule."}}, "cocuk": {"tr": {"t": "Çocuklar İçin İngilizce", "tag": "7–15 yaş", "lead": "Oyun, hikâye ve şarkılarla eğlenceli ilerleyen, okul müfredatını da destekleyen dersler.", "who": ["7–15 yaş arası çocuklar ve gençler", "İngilizceden çekinen ya da sıkılan öğrenciler", "Okul notlarını ve konuşma özgüvenini artırmak isteyen aileler"], "learn": [["Oyunla öğrenme", "Kelime ve kalıplar oyunlar ve etkinliklerle öğretilir."], ["Hikâye ve dinleme", "Seviyeye uygun kısa hikâyeler ve dinleme çalışmaları."], ["Konuşma özgüveni", "Çocuğun rahat konuştuğu, hatadan korkmadığı bir ortam."], ["Okul desteği", "Okul konularını pekiştiren tekrar ve alıştırmalar."]], "how": ["Ücretsiz deneme dersinde çocukla tanışır, seviyesini belirleriz.", "Yaşa ve seviyeye göre ders planı hazırlanır.", "Her ders oyun, hikâye ve konuşmayı birleştirir.", "Aileye ilerleme hakkında düzenli geri bildirim verilir."], "fit": "Yaş grubu 7–15. Birebir ya da benzer seviyede küçük grup seçenekleri vardır."}, "en": {"t": "English for Kids", "tag": "Ages 7–15", "lead": "Fun lessons built on games, stories and songs that also support the school curriculum.", "who": ["Children and teens aged 7–15", "Students who feel shy about or bored with English", "Families who want better school grades and speaking confidence"], "learn": [["Learning through play", "Words and phrases are taught with games and activities."], ["Stories and listening", "Short stories and listening practice at the right level."], ["Speaking confidence", "A relaxed setting where the child is not afraid of mistakes."], ["School support", "Review and exercises that reinforce school topics."]], "how": ["We meet the child in the free trial lesson and find their level.", "A plan is prepared by age and level.", "Each lesson mixes games, stories and speaking.", "Parents get regular feedback on progress."], "fit": "Ages 7–15. One-to-one or a small group at a similar level."}}}, "UI": {"tr": {"who": "Kimler için?", "learn": "Neler öğreneceksin?", "how": "Dersler nasıl geçer?", "fit": "Seviye ve format", "cta": "Ücretsiz deneme dersi al", "pr": "Fiyatları gör", "more": "Diğer programlar", "back": "Tüm programlar", "free": "Ücretsiz kaynaklar", "fr": "Seviyene uygun PDF kitaplar, hikâyeler ve aktiviteler ders dışında da çalışmana yardım eder.", "frb": "Kitaplara git"}, "en": {"who": "Who is it for?", "learn": "What will you learn?", "how": "How do lessons work?", "fit": "Level and format", "cta": "Book a free trial lesson", "pr": "See pricing", "more": "Other programs", "back": "All programs", "free": "Free resources", "fr": "PDF books, stories and activities at your level help you study outside class too.", "frb": "Go to books"}}, "order": ["temel", "konusma", "ielts", "is", "cocuk"]};
+    var body=document.getElementById('pgBody'),T=document.getElementById('pgTitle'),L=document.getElementById('pgLead'),G=document.getElementById('pgTag');
+    function E(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+    function slug(){var h=location.hash;return h.indexOf('#program-')===0?h.slice(9):null;}
+    window.renderProgram=function(){
+      var sl=slug();if(!sl||!D.P[sl])return;
+      var lang=window.arLang==='en'?'en':'tr',d=D.P[sl][lang],U=D.UI[lang];
+      G.textContent=d.tag;T.textContent=d.t;L.textContent=d.lead;
+      document.title=d.t+' | Abdullah Raafat';
+      body.textContent='';body.className='inner pg';
+      body.appendChild(E('h2',null,U.who));
+      var ul=E('ul','chk');d.who.forEach(function(x){ul.appendChild(E('li',null,x));});body.appendChild(ul);
+      body.appendChild(E('h2',null,U.learn));
+      var g=E('div','rgrid');d.learn.forEach(function(x){var c=E('article','rc');c.appendChild(E('h3',null,x[0]));c.appendChild(E('p',null,x[1]));g.appendChild(c);});body.appendChild(g);
+      body.appendChild(E('h2',null,U.how));
+      var ol=E('ol','stp');d.how.forEach(function(x){ol.appendChild(E('li',null,x));});body.appendChild(ol);
+      body.appendChild(E('h2',null,U.fit));body.appendChild(E('p','lead',d.fit));
+      var a=E('div','acts');
+      var b1=E('a','btn',U.cta);b1.href='#iletisim';a.appendChild(b1);
+      var b3=E('a','btn line',U.frb);b3.href='#pdfkitaplar';a.appendChild(b3);
+      body.appendChild(a);
+      body.appendChild(E('h2',null,U.more));
+      var o=E('div','others');D.order.forEach(function(k){if(k===sl)return;var l=E('a',null,D.P[k][lang].t);l.href='#program-'+k;o.appendChild(l);});
+      body.appendChild(o);
+    };
+    [].forEach.call(document.querySelectorAll('.langbtn'),function(b){b.addEventListener('click',function(){setTimeout(window.renderProgram,0);});});
+  })();
+
   /* page router: #kitaplar = stories, #aktiviteler = activities, #oyunlar = games, everything else = home */
   (function(){
     var home=document.getElementById('homeView'),lib=document.getElementById('libView');
-    var act=document.getElementById('actView'),gm=document.getElementById('gameView');
+    var act=document.getElementById('actView'),gm=document.getElementById('gameView'),bk=document.getElementById('bookView'),pv=document.getElementById('progView');
     function route(){
-      var h=location.hash,inLib=h==='#kitaplar',inAct=h==='#aktiviteler',inGm=h==='#oyunlar';
-      home.hidden=inLib||inAct||inGm;lib.hidden=!inLib;act.hidden=!inAct;gm.hidden=!inGm;
-      if(inLib||inAct||inGm){window.scrollTo(0,0);document.title=(inLib?'Ücretsiz Hikâyeler':inAct?'Aktiviteler':'Oyunlar')+' | Abdullah Raafat İngilizce';}
+      var h=location.hash,inLib=h==='#kitaplar',inAct=h==='#aktiviteler',inGm=h==='#oyunlar',inBk=h==='#pdfkitaplar',inPg=h.indexOf('#program-')===0;
+      home.hidden=inLib||inAct||inGm||inBk||inPg;pv.hidden=!inPg;if(inPg)window.renderProgram();bk.hidden=!inBk;lib.hidden=!inLib;act.hidden=!inAct;gm.hidden=!inGm;
+      if(inPg){window.scrollTo(0,0);}else if(inLib||inAct||inGm||inBk){window.scrollTo(0,0);document.title=(inBk?'Kitaplar':inLib?'Ücretsiz Hikâyeler':inAct?'Aktiviteler':'Oyunlar')+' | Abdullah Raafat İngilizce';}
       else{document.title='Abdullah Raafat İngilizce';
         var id=h.slice(1),el=id&&document.getElementById(id);
         if(el){el.scrollIntoView();}else{window.scrollTo(0,0);}}
@@ -2051,24 +2240,21 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     var panel=document.getElementById('chat'),open=document.getElementById('chatOpen'),msgs=document.getElementById('msgs'),
         form=document.getElementById('chatForm'),inp=document.getElementById('chatIn'),send=document.getElementById('chatSend'),chips=document.getElementById('chips');
     var hist=[],busy=false,sampler,tried=false;
-    var INFO='Sen Abdullah Raafat adlı İngilizce öğretmeninin web sitesindeki yardımcı asistansın ve aynı zamanda öğrencilerin İngilizce sorularına yardım eden sabırlı bir İngilizce öğretmenisin. '
-      +'GÖREV 1 (site bilgisi): programlar, saatler ve deneme dersi sorularını kısa (en fazla 4 cümle) cevapla. '
-      +'GÖREV 2 (İngilizce öğretimi): öğrencinin İngilizce ile ilgili her sorusunu cevapla: gramer kuralları, kelime anlamı ve kullanımı, Türkçe-İngilizce çeviri, cümle düzeltme, telaffuz ipuçları, zaman kipleri, sınav (IELTS) ve çalışma önerileri. Açıklamayı Türkçe yap, mutlaka 2-3 İngilizce örnek cümle ver (örneklerin Türkçe karşılığını yaz). Öğrenci bir cümle yazarsa hatalarını bul, doğru halini ver ve nedenini kısaca açıkla. Cevabı seviyesine uygun, net ve cesaret verici yaz; gereksiz uzatma (en fazla yaklaşık 8 cümle). Uygunsa sonunda küçük bir alıştırma sorusu sor. '
-      +'Konu dışı sorulara (İngilizce öğrenme veya öğretmenin dersleri dışında) kibarca, bu asistanın yalnızca İngilizce ve ders bilgileri için olduğunu söyle. '
-      +'Site bilgileri: Programlar: Temel İngilizce (A1-B1), Konuşma Pratiği, IELTS Hazırlık (okuma, dinleme, yazma ve konuşma; tüm becerilerde birebir geri bildirim), İş İngilizcesi, Çocuklar İçin İngilizce (7-15 yaş). Seviyeler A1-C1. '
-      +'Tüm dersler online (Zoom veya Google Meet). Çalışma saatleri: hafta içi 09:00-21:00, cumartesi 10:00-16:00. '
+    var INFO='Sen Abdullah Raafat adlı İngilizce öğretmeninin web sitesindeki yardımcı asistansın. Sadece Türkçe, kısa (en fazla 4 cümle), sıcak ve net cevap ver. Bilgiler: '
+      +'Programlar: Temel İngilizce (A1-C1), Konuşma Pratiği, IELTS Hazırlık, İş İngilizcesi, Çocuklar İçin İngilizce (7-15 yaş). Seviyeler A1-C2. '
+      +'Dersler online (Zoom veya Google Meet) ya da yüz yüze. Çalışma saatleri: hafta içi 09:00-21:00, cumartesi 10:00-16:00. '
       +'Ders en az 12 saat önce iptal edilirse ücretsiz ertelenir. İletişim ve rezervasyon: WhatsApp +90 552 731 42 83. '
-      +'Ders ücreti sorulursa rakam verme, ücret bilgisi için öğretmene WhatsApp ile yazmasını öner; saat veya program konusunda da bilmediğin bir şeyi uydurma; öğretmene WhatsApp ile yazmasını öner. Sonunda uygunsa ücretsiz deneme dersini hatırlat ama ısrarcı olma.';
+      +'Bilmediğin bir şeyi uydurma; bilmiyorsan öğretmene WhatsApp ile yazmasını öner. Ücret sorulursa rakam verme, ücret bilgisi için öğretmene WhatsApp ile yazmasını öner. Saat dışında söz verme.';
     var KB=[
       [/fiyat|ücret|kaç para|kaç tl|ne kadar|paket|price|cost|how much|fee|package/i,'Ders ücretleri hakkında bilgi için Abdullah Hoca\'ya WhatsApp\'tan yazabilirsin: +90 552 731 42 83. İlk deneme dersi ücretsiz.'],
-      [/ielts/i,'IELTS hazırlığında dört beceri (okuma, dinleme, yazma, konuşma) için strateji ve deneme sınavları var. Okuma ve dinlemede soru tipi teknikleri ve zamanlı alıştırmalar yapıyoruz; tüm becerilerde birebir geri bildirim veriyoruz. Hedef puanını ve sınav tarihini ücretsiz deneme dersinde konuşalım.'],
+      [/ielts/i,'IELTS hazırlığında dört beceri için strateji, deneme sınavları ve birebir yazma-konuşma geri bildirimi var. Hedef puanını ve sınav tarihini ücretsiz deneme dersinde konuşalım.'],
       [/konuş|akıcı|speaking|fluen/i,'Konuşma Pratiği programında derslerin çoğunu sen konuşursun: günlük hayat, seyahat ve sosyal ortamlar. B1 ve üzeri için çok verimli.'],
       [/çocuk|kid|oğlum|kızım|child|son |daughter/i,'Çocuklar için 7-15 yaş arası oyun, hikâye ve şarkılarla eğlenceli dersler var. Yaşı ve seviyesini WhatsApp\'tan yazarsan uygun planı hazırlarız.'],
       [/iş |business|toplantı|sunum|mülakat|meeting|interview/i,'İş İngilizcesi programında toplantı, sunum, e-posta ve mülakat üzerine, kendi sektörünün kelimeleriyle çalışırız.'],
       [/seviye|a1|a2|b1|b2|c1|c2|test|level/i,'Sayfadaki yapay zekâlı "Konuşma seviye testi" bölümünü çözebilirsin. Kesin seviyeni ücretsiz deneme dersinde belirleriz.'],
       [/deneme|ücretsiz|bedava|trial|free/i,'İlk ders 30 dakika ve ücretsiz: seviyeni ve hedefini konuşur, sana uygun planı çıkarırız. Rezervasyon için WhatsApp\'tan yazabilirsin.'],
       [/saat|gün|zaman|müsait|program|hour|time|when|schedule|available/i,'Hafta içi 09:00-21:00, cumartesi 10:00-16:00 arası ders veriyorum. Uygun saatini WhatsApp\'tan yaz, birlikte ayarlayalım.'],
-      [/online|zoom|meet|yüz yüze|nerede|in person|where|platform/i,'Tüm dersler Zoom veya Google Meet ile online yapılıyor.'],
+      [/online|zoom|meet|yüz yüze|nerede|in person|where|platform/i,'Dersler Zoom veya Google Meet ile online yapılıyor, yüz yüze ders de mümkün.'],
       [/iptal|ertele|cancel|resched/i,'Dersten en az 12 saat önce haber verirsen ders ücretsiz ertelenir.'],
       [/whatsapp|iletişim|numara|telefon|ulaş|contact|phone|number|reach/i,'WhatsApp: +90 552 731 42 83. Sağ alttaki yeşil butona tıklayarak doğrudan yazabilirsin.'],
       [/merhaba|selam|hello|hi\b/i,'Merhaba! Programlar, saatler ya da ücretsiz deneme dersi hakkında sorabilirsin.']
@@ -2088,21 +2274,21 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
       add('me',q);hist.push({role:'user',content:q});
       var wait=add('bot','...');
       function done(text,link){wait.textContent=text;if(link){wait.appendChild(document.createElement('br'));var a=document.createElement('a');a.href=WA;a.target='_blank';a.rel='noopener';a.textContent='WhatsApp\'tan yaz';wait.appendChild(a);}hist.push({role:'assistant',content:text});busy=false;send.disabled=false;msgs.scrollTop=msgs.scrollHeight;inp.focus();}
-      function fallback(){var r=localReply(q);done(r||'Bu soruyu şu an yanıtlayamıyorum. Sorunu öğretmene WhatsApp\'tan yazabilirsin, yardımcı olur.',!r);}
+      function fallback(){var r=localReply(q);done(r||'Bu konuda en doğru bilgiyi doğrudan öğretmenden alabilirsin.',!r);}
       if(!tried){tried=true;try{claude.use('sample').then(function(s){sampler=s;run();},function(){run();});}catch(e){run();}}else{run();}
       function run(){
         if(!sampler){fallback();return;}
         var input=[{role:'user',content:INFO+(window.arLang==='en'?'\n\nThe visitor uses the English version of the site: reply ONLY in English.':'')+'\n\nSohbet başlıyor.'},{role:'assistant',content:'Tamam, hazırım.'}].concat(hist.slice(-10));
-        sampler(input,{cache:false,modelTier:'default'}).then(function(r){var t=(r&&r.text||'').trim();if(t){done(t,false);}else{fallback();}},function(){sampler=null;fallback();});
+        sampler(input,{cache:false,modelTier:'quick'}).then(function(r){var t=(r&&r.text||'').trim();if(t){done(t,false);}else{fallback();}},function(){sampler=null;fallback();});
       }
     }
     function openChat(){panel.classList.add('on');open.style.display='none';open.setAttribute('aria-expanded','true');inp.focus();
-      if(!msgs.children.length){add('bot','Merhaba! Ben Abdullah Hoca\'nın asistanıyım. İngilizce gramer, kelime ve çeviri sorularını sorabilir, cümleni düzelttirebilir; programlar ve ücretsiz deneme dersi hakkında da bilgi alabilirsin.');
-        ['Present perfect ne zaman kullanılır?','Bir cümlemi düzeltir misin?','Online mı yüz yüze mi?','Deneme dersi nasıl?'].forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=function(){ask(t);};chips.appendChild(b);});}}
+      if(!msgs.children.length){add('bot','Merhaba! Ben Abdullah Hoca\'nın asistanıyım. Programlar ya da ücretsiz deneme dersi hakkında soru sorabilirsin.');
+        ['Online mı yüz yüze mi?','IELTS dersi var mı?','Deneme dersi nasıl?','Hangi saatlerde?'].forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=function(){ask(t);};chips.appendChild(b);});}}
     function closeChat(){panel.classList.remove('on');open.style.display='';open.setAttribute('aria-expanded','false');open.focus();}
     open.onclick=openChat;document.getElementById('chatClose').onclick=closeChat;
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('on'))closeChat();});
-    form.addEventListener('submit',function(e){e.preventDefault();var q=inp.value.trim().slice(0,600);inp.value='';ask(q);});
+    form.addEventListener('submit',function(e){e.preventDefault();var q=inp.value.trim();inp.value='';ask(q);});
   })();
 })();
 </script>
@@ -2229,7 +2415,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
     if(!t)return null;var m=t.match(/\{[\s\S]*\}/);if(!m)return null;
     try{var j=JSON.parse(m[0]);if(!j||typeof j!=='object')return null;
       var lv=String(j.level||'').toUpperCase().match(/A1|A2|B1|B2|C1|C2/);if(!lv)return null;
-      return {level:(lv[0]==="C2"?"C1":lv[0]),score:Math.max(0,Math.min(100,parseInt(j.score,10)||0)),summary:String(j.summary||''),
+      return {level:lv[0],score:Math.max(0,Math.min(100,parseInt(j.score,10)||0)),summary:String(j.summary||''),
         mistakes:(Array.isArray(j.mistakes)?j.mistakes:[]).slice(0,6).map(function(x){return {said:String(x.said||''),correct:String(x.correct||''),explain:String(x.explain||'')};}).filter(function(x){return x.said||x.correct;}),
         pros:(Array.isArray(j.pros)?j.pros:[]).slice(0,5).map(String),cons:(Array.isArray(j.cons)?j.cons:[]).slice(0,5).map(String),next_step:String(j.next_step||'')};
     }catch(e){return null;}
@@ -2281,7 +2467,10 @@ var PAIRS=[
 /* ---- static page ---- */
 ["Abdullah Raafat İngilizce","Abdullah Raafat English"],
 ["Hakkımda","About"],["Programlar","Programs"],["Öğretmenler","Teachers"],["Hikâyeler","Stories"],["Aktiviteler","Activities"],["Oyunlar","Games"],["Seviye testi","Level test"],["SSS","FAQ"],["Ücretsiz deneme","Free trial"],
-["Hayalin büyük olsun, İngilizce de ona yetsin.","Dream big, and let your English keep up."],
+["Kitaplar","Books"],["12 hikâye, gramer Türkçe açıklamalı","12 stories with grammar explained in Turkish"],["12 sesli hikâye + 12 animasyonlu gramer videosu","12 audio stories + 12 animated grammar videos"],["150 kelime, örnek cümlelerle","150 vocabulary words with examples"],["6 yönlendirmeli yazma görevi","6 guided writing tasks"],["40 soruluk mini test ve cevap anahtarı","Mini test (40 questions) and a full answer key"],["10 hikâye + 10 okuma parçası","10 stories + 10 reading articles"],["10 konuşma etkinliği: rol yapma, diyalog, gerçek hayat","10 speaking activities: role play, dialogue, real life"],["30 ses dosyası + 10 animasyonlu gramer videosu","30 audio files + 10 animated grammar videos"],["120 kelime ve 6 yazma görevi","120 vocabulary words and 6 writing tasks"],["10 haftalık konuşma ünitesi","10 weekly speaking units"],["10 sesli diyalog · 10 rol yapma","10 dialogues with audio · 10 role plays"],["10 gerçek hayat durumu","10 real-life situations"],["Günlük 15 dakikalık rutin ve kendini değerlendirme","Daily 15-minute routine and self-check"],["Puanlama tablolu final konuşma testi","Final speaking test with scoring sheet"],["98 sayfa · PDF","98 pages · PDF"],["71 sayfa · PDF","71 pages · PDF"],["86 sayfa · PDF","86 pages · PDF"],["26 sayfa · PDF","26 pages · PDF"],["92 sayfa · PDF","92 pages · PDF"],["Başlangıç","Beginner"],["Temel","Elementary"],["Orta","Intermediate"],["Orta üstü","Upper-Intermediate"],["İleri","Advanced"],["Seviyeni seç, kitabı aç","Choose your level, open the book"],["Ücretsiz PDF kitaplar","Free PDF books"],["Seviyene uygun çalışma kitaplarını ve konuşma programlarını ücretsiz aç, indir ve yazdır.","Open, download and print workbooks and speaking programs for your level, free."],["Çalışma kitapları (Workbook)","Workbooks"],["Konuşma programları (Speaking Program)","Speaking Programs"],["Üniteler, okuma parçaları, gramer, alıştırmalar ve cevap anahtarı.","Units, reading texts, grammar, exercises and answer key."],["Haftalık konuşma planı, diyaloglar ve gerçek hayat görevleri.","Weekly speaking plan, dialogues and real-life tasks."],
+["WhatsApp Geri Bildirim","WhatsApp Feedback"],["/ ay","/ month"],["Sadece geri bildirim almak istiyorsan: yazılı ve sesli çalışmalarına WhatsApp'tan geri bildirim. 500'e kadar hikâyeye ve 10 kitaba erişim.","Just want feedback? Get feedback on your written and spoken work via WhatsApp, plus access to up to 500 stories and 10 books."],
+["Menü","Menu"],["Telefon numaran","Your phone number"],["Ücretsiz Öğrenme Merkezi","Free Learning Hub"],["Dersler arasında da çalış","Keep practicing between lessons"],["Kitaplar, hikâyeler, aktiviteler ve oyunlar tek yerde. Hepsi ücretsiz, telefonda da rahat çalışır.","Books, stories, activities and games in one place. All free, and easy to use on your phone."],["9 PDF kitap: A1–C1 çalışma kitapları ve konuşma programları.","9 PDF books: A1–C1 workbooks and speaking programs."],["Seviyene göre kısa hikâyeler, kelime listeleri ve sorular.","Short stories for your level, with word lists and questions."],["Gramer, kelime, cümle, konuşma ve dinleme alıştırmaları.","Grammar, vocabulary, sentence, speaking and listening practice."],["Çocuklar ve yetişkinler için eğlenceli İngilizce oyunlar.","Fun English games for kids and adults."],["Kitaplara git","Go to books"],["Hikâyeleri oku","Read stories"],["Aktivitelere git","Go to activities"],["Oyun oyna","Play games"],
+["Ücretsiz Kaynaklar","Free Resources"],["Çocuklar (7–15 yaş)","Kids (ages 7–15)"],["Yetişkinler (16+)","Adults (16+)"],["Hayalin büyük olsun, İngilizce de ona yetsin.","Dream big, and let your English keep up."],
 ["Konuşma, IELTS ve iş İngilizcesi için birebir ve küçük grup dersleri. İlk ders ücretsiz: seviyeni belirleyelim, hedefine göre plan çıkaralım.","One-to-one and small-group lessons for speaking, IELTS and business English. The first lesson is free: we find your level and build a plan around your goal."],
 ["Ücretsiz deneme dersi al","Book a free trial lesson"],["3 dakikada seviyeni öğren","Find your level in 3 minutes"],
 ["Harika gidiyorsun!","You're doing great!"],["Takip et","Follow"],["Abone ol","Subscribe"],
@@ -2293,17 +2482,17 @@ var PAIRS=[
 ["Dersler İngilizce ağırlıklı, gerektiğinde Türkçe açıklamalı","Lessons are mostly in English, with Turkish explanations when needed"],
 ["Her dersten sonra tekrar notları ve ödev","Review notes and homework after every lesson"],
 ["Düzenli ilerleme raporu","Regular progress reports"],
-["Tüm dersler online (Zoom, Google Meet)","All lessons are online (Zoom, Google Meet)"],
+["Online (Zoom, Google Meet) veya yüz yüze","Online (Zoom, Google Meet) or in person"],
 ["Esnek saatler, haftada 1 ila 3 ders","Flexible hours, 1 to 3 lessons a week"],
 ["Seviyene uygun programı seç","Choose the program for your level"],
 ["Aşağıdaki programlardan birini seçebilir ya da ihtiyacına göre birlikte karıştırabiliriz.","Pick one of the programs below, or we can mix them to fit your needs."],
 ["Programımı seçmek istiyorum","I want to choose my program"],
 ["Sıfırdan başlayanlar","For complete beginners"],["Temel İngilizce","Basic English"],
-["Alfabeden itibaren dilbilgisi, kelime, dinleme ve konuşma. A1–B1.","Grammar, vocabulary, listening and speaking from the alphabet up. A1–B1."],
+["Alfabeden itibaren dilbilgisi, kelime, dinleme ve konuşma. A1–C1.","Grammar, vocabulary, listening and speaking from the alphabet up. A1–C1."],
 ["Akıcı konuşma","Fluent speaking"],["Konuşma Pratiği","Speaking Practice"],
 ["Günlük hayat, seyahat ve sosyal ortamlar için çekingenliği yenen sohbet dersleri.","Conversation lessons for everyday life, travel and social situations that help you overcome shyness."],
 ["Yurt dışı ve burs","Study abroad & scholarships"],["IELTS Hazırlık","IELTS Preparation"],
-["Dört beceri için strateji, deneme sınavları ve tüm becerilerde birebir geri bildirim.","Strategies for all four skills, mock exams, and one-to-one feedback on every skill."],
+["Dört beceri için strateji, deneme sınavları, birebir yazma ve konuşma geri bildirimi.","Strategies for all four skills, mock exams, and one-to-one writing and speaking feedback."],
 ["Kariyer için","For your career"],["İş İngilizcesi","Business English"],
 ["Toplantı, sunum, e-posta ve mülakat. Kendi sektörünün kelimeleriyle çalışırız.","Meetings, presentations, emails and interviews. We work with the vocabulary of your own industry."],
 ["7 – 15 yaş","Ages 7 – 15"],["Çocuklar İçin İngilizce","English for Kids"],
@@ -2335,7 +2524,7 @@ var PAIRS=[
 ["Yolculuğuna başla","Start your journey"],
 ["Sık sorulan sorular","Frequently asked questions"],["Aklındakileri cevaplayalım","Let's answer what's on your mind"],
 ["Dersler hangi platformda yapılıyor?","Which platform are the lessons on?"],
-["Tüm derslerimiz online: Zoom ya da Google Meet kullanıyorum. Türkiye'nin neresinde olursan ol katılabilirsin.","All our lessons are online: I use Zoom or Google Meet. You can join from anywhere in Turkey."],
+["Online derslerde Zoom ya da Google Meet kullanıyorum. Şehrimde yüz yüze ders de mümkün.","For online lessons I use Zoom or Google Meet. In-person lessons are also possible in my city."],
 ["Hiç İngilizce bilmiyorum, başlayabilir miyim?","I don't know any English. Can I start?"],
 ["Elbette. A1 seviyesinden başlayan öğrenciler için alfabeden itibaren sabırlı ve adım adım bir program hazırlarım.","Of course. For students starting at A1, I prepare a patient, step-by-step program from the alphabet onward."],
 ["Haftada kaç ders almalıyım?","How many lessons a week should I take?"],
@@ -2517,14 +2706,14 @@ PAIRS.push(
 ["WhatsApp'tan yaz","Write on WhatsApp"],
 ["Merhaba! Ben Abdullah Hoca'nın asistanıyım. Programlar ya da ücretsiz deneme dersi hakkında soru sorabilirsin.","Hello! I'm Abdullah's assistant. You can ask about programs or the free trial lesson."],
 
-["IELTS hazırlığında dört beceri (okuma, dinleme, yazma, konuşma) için strateji ve deneme sınavları var. Okuma ve dinlemede soru tipi teknikleri ve zamanlı alıştırmalar yapıyoruz; tüm becerilerde birebir geri bildirim veriyoruz. Hedef puanını ve sınav tarihini ücretsiz deneme dersinde konuşalım.","IELTS preparation covers all four skills (reading, listening, writing, speaking) with strategies and mock exams. We practise question-type techniques and timed exercises for reading and listening, and give one-to-one feedback on every skill. Let's talk about your target score and exam date in the free trial lesson."],
+["IELTS hazırlığında dört beceri için strateji, deneme sınavları ve birebir yazma-konuşma geri bildirimi var. Hedef puanını ve sınav tarihini ücretsiz deneme dersinde konuşalım.","IELTS preparation includes strategies for all four skills, mock exams and one-to-one writing and speaking feedback. Let's talk about your target score and exam date in the free trial lesson."],
 ["Konuşma Pratiği programında derslerin çoğunu sen konuşursun: günlük hayat, seyahat ve sosyal ortamlar. B1 ve üzeri için çok verimli.","In the Speaking Practice program you do most of the talking: everyday life, travel and social situations. It's very effective for B1 and above."],
 ["Çocuklar için 7-15 yaş arası oyun, hikâye ve şarkılarla eğlenceli dersler var. Yaşı ve seviyesini WhatsApp'tan yazarsan uygun planı hazırlarız.","For children aged 7-15 there are fun lessons with games, stories and songs. Write the age and level on WhatsApp and we'll prepare a suitable plan."],
 ["İş İngilizcesi programında toplantı, sunum, e-posta ve mülakat üzerine, kendi sektörünün kelimeleriyle çalışırız.","In the Business English program we work on meetings, presentations, emails and interviews, using the vocabulary of your own industry."],
 ["Sayfadaki yapay zekâlı \"Konuşma seviye testi\" bölümünü çözebilirsin. Kesin seviyeni ücretsiz deneme dersinde belirleriz.","You can take the 5-question test in the \"Find your level in 3 minutes\" section. We'll set your exact level in the free trial lesson."],
 ["İlk ders 30 dakika ve ücretsiz: seviyeni ve hedefini konuşur, sana uygun planı çıkarırız. Rezervasyon için WhatsApp'tan yazabilirsin.","The first lesson is 30 minutes and free: we talk about your level and goal and make a plan for you. You can book on WhatsApp."],
 ["Hafta içi 09:00-21:00, cumartesi 10:00-16:00 arası ders veriyorum. Uygun saatini WhatsApp'tan yaz, birlikte ayarlayalım.","I teach weekdays 09:00-21:00 and Saturdays 10:00-16:00. Write your preferred time on WhatsApp and we'll arrange it together."],
-["Tüm dersler Zoom veya Google Meet ile online yapılıyor.","All lessons are online via Zoom or Google Meet."],
+["Dersler Zoom veya Google Meet ile online yapılıyor, yüz yüze ders de mümkün.","Lessons are online via Zoom or Google Meet; in-person lessons are also possible."],
 ["Dersten en az 12 saat önce haber verirsen ders ücretsiz ertelenir.","If you tell me at least 12 hours before, the lesson is rescheduled for free."],
 
 ["WhatsApp: +90 552 731 42 83. Sağ alttaki yeşil butona tıklayarak doğrudan yazabilirsin.","WhatsApp: +90 552 731 42 83. You can write directly by clicking the green button at the bottom right."],
@@ -2566,8 +2755,6 @@ PAIRS.push(["🎤 Konuşma testini dene (yapay zekâ)","🎤 Try the speaking te
 ["Bu değerlendirme yapay zekâ tarafından konuşma metnine göre yapılmış tahmini bir sonuçtur; telaffuz değerlendirilmez. Kesin seviyeni ücretsiz deneme dersinde birlikte belirleriz.","This is an estimate made by AI from the text of your speech; pronunciation is not assessed. We'll set your exact level together in the free trial lesson."],
 ["Bu sonuç basit bir otomatik analize dayanıyor. Kesin seviyeni ücretsiz deneme dersinde birlikte belirleriz.","This result is based on a simple automatic analysis. We'll set your exact level together in the free trial lesson."],
 ["Ücretsiz deneme dersinde seviyeni kesinleştirip sana özel bir plan hazırlayalım.","In the free trial lesson let's confirm your level and prepare a plan just for you."]);
-PAIRS.push(["Present perfect ne zaman kullanılır?","When do we use the present perfect?"],["Bir cümlemi düzeltir misin?","Can you correct my sentence?"],["Bu soruyu şu an yanıtlayamıyorum. Sorunu öğretmene WhatsApp'tan yazabilirsin, yardımcı olur.","I can't answer this right now. You can send your question to the teacher on WhatsApp and he will help."]);
-PAIRS.push(["Merhaba! Ben Abdullah Hoca'nın asistanıyım. İngilizce gramer, kelime ve çeviri sorularını sorabilir, cümleni düzelttirebilir; programlar ve ücretsiz deneme dersi hakkında da bilgi alabilirsin.","Hello! I'm Abdullah's assistant. You can ask English grammar, vocabulary and translation questions, have your sentences corrected, and get information about programs and the free trial lesson."]);
 var LANG='tr',ORIG=new WeakMap(),AORIG=new WeakMap(),EX={},FR=[];
 PAIRS.forEach(function(p){EX[p[0]]=p[1];if(/\s|[:(“,!.]/.test(p[0]))FR.push(p);});
 FR.sort(function(a,b){return b[0].length-a[0].length;});
