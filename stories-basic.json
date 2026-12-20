@@ -1,99 +1,489 @@
 {
- "_doc": "Story collection for Speaking > Basic level. Add stories to the 'stories' array; the site shows them automatically (no code change needed). See library/README.md for the fields.",
- "goal": "speaking",
- "level": "basic",
  "stories": [
   {
    "id": "basic-001",
    "level": "beginner",
+   "minutes": 10,
    "title": {
-    "en": "The Red Umbrella",
-    "tr": "Kırmızı Şemsiye"
+    "tr": "Akçaağaç Sokağı'ndaki Küçük Fırın",
+    "en": "The Little Bakery on Maple Street"
    },
+   "titleEn": "The Little Bakery on Maple Street",
    "summary": {
-    "en": "It is raining, and Mina meets a new friend at the bus stop.",
-    "tr": "Yağmur yağıyor ve Mina durakta yeni bir arkadaşla tanışıyor."
+    "tr": "Ela, büyükbabasının eski fırınında gizli bir tarif buluyor ve fırını kurtarmaya çalışıyor.",
+    "en": "Ela finds a secret recipe in her grandfather's old bakery and tries to save it."
    },
-   "minutes": 2,
    "cover": "basic-001.jpg",
-   "audio": "basic-001.mp3",
-   "video": "",
-   "parts": [
+   "chapters": [
     {
-     "en": "It is Monday morning. Mina is at the bus stop. It is raining, and she has no umbrella.",
-     "tr": "Pazartesi sabahı. Mina otobüs durağında. Yağmur yağıyor ve şemsiyesi yok."
+     "title": "The Old Bakery",
+     "tr": "Eski Fırın",
+     "audio": "basic-001-1.mp3",
+     "paras": [
+      [
+       {
+        "en": "Ela is ten years old.",
+        "tr": "Ela on yaşında."
+       },
+       {
+        "en": "She lives in a small town with her mother.",
+        "tr": "Annesiyle birlikte küçük bir kasabada yaşıyor."
+       },
+       {
+        "en": "Every summer she visits her grandfather, Ahmet.",
+        "tr": "Her yaz büyükbabası Ahmet'i ziyaret ediyor."
+       }
+      ],
+      [
+       {
+        "en": "Her grandfather has a little bakery on Maple Street.",
+        "tr": "Büyükbabasının Akçaağaç Sokağı'nda küçük bir fırını var."
+       },
+       {
+        "en": "It is very old.",
+        "tr": "Çok eski."
+       },
+       {
+        "en": "The walls are yellow and the door is blue.",
+        "tr": "Duvarlar sarı, kapı ise mavi."
+       },
+       {
+        "en": "Many years ago, the bakery was always full of people.",
+        "tr": "Yıllar önce fırın hep insanlarla doluydu."
+       },
+       {
+        "en": "Now it is quiet.",
+        "tr": "Şimdi sessiz."
+       },
+       {
+        "en": "Only a few people come each day.",
+        "tr": "Her gün sadece birkaç kişi geliyor."
+       }
+      ],
+      [
+       {
+        "en": "Ela loves the bakery.",
+        "tr": "Ela fırını çok seviyor."
+       },
+       {
+        "en": "She loves the smell of warm bread in the morning.",
+        "tr": "Sabahları sıcak ekmeğin kokusuna bayılıyor."
+       },
+       {
+        "en": "But she can see that her grandfather is sad.",
+        "tr": "Ama büyükbabasının üzgün olduğunu görebiliyor."
+       },
+       {
+        "en": "\"Grandpa, why are you sad?\" she asks.",
+        "tr": "\"Dede, neden üzgünsün?\" diye soruyor."
+       },
+       {
+        "en": "He smiles a little.",
+        "tr": "Dedesi biraz gülümsüyor."
+       },
+       {
+        "en": "\"A new supermarket opened near here,\" he says.",
+        "tr": "\"Buraya yakın yeni bir süpermarket açıldı,\" diyor."
+       },
+       {
+        "en": "\"People buy their bread there now.\"",
+        "tr": "\"İnsanlar artık ekmeklerini oradan alıyor.\""
+       }
+      ]
+     ]
     },
     {
-     "en": "A boy comes to the bus stop. He has a big red umbrella. “Hello,” he says. “Do you want to share my umbrella?”",
-     "tr": "Bir çocuk durağa geliyor. Büyük kırmızı bir şemsiyesi var. “Merhaba,” diyor. “Şemsiyemi paylaşmak ister misin?”"
+     "title": "The Tin Box",
+     "tr": "Teneke Kutu",
+     "audio": "basic-001-2.mp3",
+     "paras": [
+      [
+       {
+        "en": "One rainy afternoon, Ela is alone in the bakery.",
+        "tr": "Yağmurlu bir öğleden sonra Ela fırında yalnız."
+       },
+       {
+        "en": "She wants to find some flour in the kitchen.",
+        "tr": "Mutfakta biraz un bulmak istiyor."
+       },
+       {
+        "en": "Behind the big oven, she sees a small tin box.",
+        "tr": "Büyük fırının arkasında küçük bir teneke kutu görüyor."
+       },
+       {
+        "en": "It is covered in dust.",
+        "tr": "Kutu tozla kaplı."
+       }
+      ],
+      [
+       {
+        "en": "She opens the box carefully.",
+        "tr": "Kutuyu dikkatlice açıyor."
+       },
+       {
+        "en": "Inside, there is an old letter and a photo.",
+        "tr": "İçinde eski bir mektup ve bir fotoğraf var."
+       },
+       {
+        "en": "In the photo, a young woman stands in front of the bakery.",
+        "tr": "Fotoğrafta genç bir kadın fırının önünde duruyor."
+       },
+       {
+        "en": "She is holding a big round cake.",
+        "tr": "Elinde büyük, yuvarlak bir kek tutuyor."
+       },
+       {
+        "en": "She looks very happy.",
+        "tr": "Çok mutlu görünüyor."
+       }
+      ],
+      [
+       {
+        "en": "Ela reads the letter.",
+        "tr": "Ela mektubu okuyor."
+       },
+       {
+        "en": "It is from her grandmother, Mine.",
+        "tr": "Mektup büyükannesi Mine'den."
+       },
+       {
+        "en": "\"My dear Ahmet,\" the letter says, \"my best recipe is hidden in this box.\"",
+        "tr": "\"Sevgili Ahmet'im,\" diye yazıyor mektup, \"en güzel tarifim bu kutuda saklı.\""
+       },
+       {
+        "en": "\"Use it when you need it. Love, Mine.\"",
+        "tr": "\"İhtiyacın olduğunda kullan. Sevgilerle, Mine.\""
+       },
+       {
+        "en": "Ela looks again.",
+        "tr": "Ela tekrar bakıyor."
+       },
+       {
+        "en": "At the bottom of the box, there is a small card with a recipe.",
+        "tr": "Kutunun dibinde, üzerinde bir tarif yazan küçük bir kart var."
+       }
+      ]
+     ]
     },
     {
-     "en": "“Yes, please!” says Mina. “Thank you. My name is Mina.” “I'm Omar,” says the boy. “Where are you going?” “I'm going to school.”",
-     "tr": "“Evet, lütfen!” diyor Mina. “Teşekkürler. Benim adım Mina.” “Ben Omar,” diyor çocuk. “Nereye gidiyorsun?” “Okula gidiyorum.”"
+     "title": "The Secret Recipe",
+     "tr": "Gizli Tarif",
+     "audio": "basic-001-3.mp3",
+     "paras": [
+      [
+       {
+        "en": "Ela runs to her grandfather.",
+        "tr": "Ela koşarak büyükbabasının yanına gidiyor."
+       },
+       {
+        "en": "\"Grandpa, look! I found something!\"",
+        "tr": "\"Dede, bak! Bir şey buldum!\""
+       },
+       {
+        "en": "He reads the letter, and his eyes become wet.",
+        "tr": "Mektubu okuyor ve gözleri doluyor."
+       },
+       {
+        "en": "\"This is your grandmother's honey cake,\" he says.",
+        "tr": "\"Bu, büyükannenin bal keki,\" diyor."
+       },
+       {
+        "en": "\"I forgot it. It was famous in our town.\"",
+        "tr": "\"Onu unutmuşum. Kasabamızda çok ünlüydü.\""
+       }
+      ],
+      [
+       {
+        "en": "\"Let's make it together,\" says Ela.",
+        "tr": "\"Hadi onu birlikte yapalım,\" diyor Ela."
+       },
+       {
+        "en": "They buy eggs, honey, walnuts and flour.",
+        "tr": "Yumurta, bal, ceviz ve un alıyorlar."
+       },
+       {
+        "en": "The kitchen is warm and noisy.",
+        "tr": "Mutfak sıcak ve gürültülü."
+       },
+       {
+        "en": "Ela mixes the eggs and the honey.",
+        "tr": "Ela yumurtaları ve balı karıştırıyor."
+       },
+       {
+        "en": "Grandpa puts the cake in the oven.",
+        "tr": "Dede keki fırına koyuyor."
+       }
+      ],
+      [
+       {
+        "en": "After one hour, a sweet smell fills the bakery.",
+        "tr": "Bir saat sonra fırını tatlı bir koku dolduruyor."
+       },
+       {
+        "en": "Grandpa takes the cake out.",
+        "tr": "Dede keki fırından çıkarıyor."
+       },
+       {
+        "en": "It is golden and soft.",
+        "tr": "Kek altın renginde ve yumuşak."
+       },
+       {
+        "en": "Ela tries a small piece.",
+        "tr": "Ela küçük bir parça deniyor."
+       },
+       {
+        "en": "\"It is delicious!\" she says.",
+        "tr": "\"Çok lezzetli!\" diyor."
+       },
+       {
+        "en": "Grandpa laughs for the first time in many weeks.",
+        "tr": "Dede haftalar sonra ilk kez gülüyor."
+       }
+      ]
+     ]
     },
     {
-     "en": "“Me too!” says Omar. The bus comes, and they get on together. Now Mina has a new friend, and she is not sad about the rain.",
-     "tr": "“Ben de!” diyor Omar. Otobüs geliyor ve birlikte biniyorlar. Artık Mina'nın yeni bir arkadaşı var ve yağmura üzülmüyor."
+     "title": "The Big Day",
+     "tr": "Büyük Gün",
+     "audio": "basic-001-4.mp3",
+     "paras": [
+      [
+       {
+        "en": "The next morning, Ela writes a sign: \"Fresh honey cake today! Come and try it for free.\"",
+        "tr": "Ertesi sabah Ela bir tabela yazıyor: \"Bugün taze bal keki! Gelin, bedava deneyin.\""
+       },
+       {
+        "en": "She puts it in front of the blue door.",
+        "tr": "Tabelayı mavi kapının önüne koyuyor."
+       },
+       {
+        "en": "At first, nobody comes.",
+        "tr": "Önce kimse gelmiyor."
+       },
+       {
+        "en": "Ela feels worried.",
+        "tr": "Ela endişeleniyor."
+       }
+      ],
+      [
+       {
+        "en": "Then an old woman stops.",
+        "tr": "Sonra yaşlı bir kadın duruyor."
+       },
+       {
+        "en": "She reads the sign and smells the cake.",
+        "tr": "Tabelayı okuyor ve kekin kokusunu alıyor."
+       },
+       {
+        "en": "\"This smell... I remember it,\" she says.",
+        "tr": "\"Bu koku... Hatırlıyorum,\" diyor."
+       },
+       {
+        "en": "She takes a piece and smiles.",
+        "tr": "Bir parça alıyor ve gülümsüyor."
+       },
+       {
+        "en": "\"It is Mine's cake! I ate it when I was a child.\"",
+        "tr": "\"Bu Mine'nin keki! Çocukken yerdim.\""
+       }
+      ],
+      [
+       {
+        "en": "The old woman tells her neighbours.",
+        "tr": "Yaşlı kadın komşularına anlatıyor."
+       },
+       {
+        "en": "Soon, a long line of people stands on Maple Street.",
+        "tr": "Çok geçmeden Akçaağaç Sokağı'nda uzun bir insan sırası oluşuyor."
+       },
+       {
+        "en": "Children, mothers and old men all want a piece.",
+        "tr": "Çocuklar, anneler ve yaşlı amcalar, hepsi bir parça istiyor."
+       },
+       {
+        "en": "By the afternoon, there is no cake left.",
+        "tr": "Öğleden sonraya kadar hiç kek kalmıyor."
+       }
+      ]
+     ]
+    },
+    {
+     "title": "The Sweet Ending",
+     "tr": "Tatlı Son",
+     "audio": "basic-001-5.mp3",
+     "paras": [
+      [
+       {
+        "en": "That evening, Grandpa and Ela sit in the bakery and count the money.",
+        "tr": "O akşam Dede ile Ela fırında oturup parayı sayıyorlar."
+       },
+       {
+        "en": "It is more than the bakery made in a whole month.",
+        "tr": "Bu, fırının bir ayda kazandığından daha fazla."
+       },
+       {
+        "en": "\"We must make more cake tomorrow,\" says Grandpa.",
+        "tr": "\"Yarın daha fazla kek yapmalıyız,\" diyor Dede."
+       },
+       {
+        "en": "He looks happy again.",
+        "tr": "Yine mutlu görünüyor."
+       }
+      ],
+      [
+       {
+        "en": "Every day after that, people come to the bakery.",
+        "tr": "Ondan sonra her gün insanlar fırına geliyor."
+       },
+       {
+        "en": "They buy bread, cakes and the famous honey cake.",
+        "tr": "Ekmek, kek ve ünlü bal kekinden alıyorlar."
+       },
+       {
+        "en": "Some of them even come from other towns.",
+        "tr": "Bazıları başka kasabalardan bile geliyor."
+       },
+       {
+        "en": "Grandpa teaches Ela all of his grandmother's secrets.",
+        "tr": "Dede, Ela'ya büyükannesinin bütün sırlarını öğretiyor."
+       }
+      ],
+      [
+       {
+        "en": "At the end of the summer, Ela hangs the old photo on the wall.",
+        "tr": "Yazın sonunda Ela eski fotoğrafı duvara asıyor."
+       },
+       {
+        "en": "Under it, she writes: \"Mine's Honey Cake – Made with love.\"",
+        "tr": "Altına şunu yazıyor: \"Mine'nin Bal Keki – Sevgiyle yapıldı.\""
+       },
+       {
+        "en": "Grandpa gives her a big hug.",
+        "tr": "Dede ona sımsıkı sarılıyor."
+       },
+       {
+        "en": "\"You saved our little bakery,\" he says.",
+        "tr": "\"Küçük fırınımızı kurtardın,\" diyor."
+       },
+       {
+        "en": "Ela smiles.",
+        "tr": "Ela gülümsüyor."
+       },
+       {
+        "en": "She knows she will come back next summer.",
+        "tr": "Gelecek yaz geri geleceğini biliyor."
+       }
+      ]
+     ]
     }
    ],
    "vocab": [
     {
-     "en": "umbrella",
-     "tr": "şemsiye"
+     "en": "bakery",
+     "tr": "fırın"
     },
     {
-     "en": "rain",
-     "tr": "yağmur"
-    },
-    {
-     "en": "bus stop",
-     "tr": "otobüs durağı"
-    },
-    {
-     "en": "share",
-     "tr": "paylaşmak"
-    },
-    {
-     "en": "friend",
-     "tr": "arkadaş"
-    },
-    {
-     "en": "school",
-     "tr": "okul"
-    },
-    {
-     "en": "together",
-     "tr": "birlikte"
+     "en": "bread",
+     "tr": "ekmek"
     },
     {
      "en": "sad",
      "tr": "üzgün"
+    },
+    {
+     "en": "dust",
+     "tr": "toz"
+    },
+    {
+     "en": "letter",
+     "tr": "mektup"
+    },
+    {
+     "en": "recipe",
+     "tr": "tarif"
+    },
+    {
+     "en": "hidden",
+     "tr": "saklı, gizli"
+    },
+    {
+     "en": "honey",
+     "tr": "bal"
+    },
+    {
+     "en": "delicious",
+     "tr": "çok lezzetli"
+    },
+    {
+     "en": "sign",
+     "tr": "tabela"
+    },
+    {
+     "en": "neighbour",
+     "tr": "komşu"
+    },
+    {
+     "en": "famous",
+     "tr": "ünlü"
+    },
+    {
+     "en": "line",
+     "tr": "sıra, kuyruk"
+    },
+    {
+     "en": "hug",
+     "tr": "sarılma"
+    },
+    {
+     "en": "save",
+     "tr": "kurtarmak"
     }
    ],
    "questions": [
     {
-     "q": "What day is it?",
+     "q": "What colour is the door of the bakery?",
      "options": [
-      "Monday",
-      "Friday"
+      "Yellow",
+      "Blue",
+      "Red"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does Ela find the tin box?",
+     "options": [
+      "In the garden",
+      "Under the bed",
+      "Behind the big oven"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Whose recipe is in the box?",
+     "options": [
+      "Her grandmother's",
+      "Her mother's",
+      "Her teacher's"
      ],
      "answer": 0
     },
     {
-     "q": "What does Omar have?",
+     "q": "Why does the old woman smile?",
      "options": [
-      "A big red umbrella",
-      "A blue bag"
+      "She is hungry",
+      "She remembers the cake from her childhood",
+      "She wants to buy bread"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
-     "q": "Where are they going?",
+     "q": "What does Ela write under the old photo?",
      "options": [
-      "To school",
-      "To the market"
+      "Welcome to Maple Street",
+      "Fresh bread every day",
+      "Mine's Honey Cake – Made with love"
      ],
-     "answer": 0
+     "answer": 2
     }
    ]
   }

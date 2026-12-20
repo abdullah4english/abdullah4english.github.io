@@ -564,6 +564,51 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
 .fl-share{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;text-decoration:none;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.2)}
 .fl-rcover{width:100%;border-radius:28px;display:block;margin-bottom:22px;aspect-ratio:4/3;object-fit:cover}
 .pill a.on{background:rgba(255,255,255,.16)}
+/* book reader */
+.fl-reader.book{max-width:1060px}
+.bk-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.bk-title{font-weight:800;font-size:17px;text-align:center;flex:1}
+.bk-btn{border:0;background:var(--soft);color:var(--ink);border-radius:999px;padding:10px 18px;font:inherit;font-weight:800;font-size:15px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.bk-btn.bk-share{background:var(--teal);color:#fff}.bk-btn:disabled,.bk-side:disabled{opacity:.35;cursor:default}
+.bk-stage{display:flex;align-items:center;justify-content:center;gap:14px;background:var(--soft);border-radius:28px;padding:20px 12px}
+.bk-side{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:30px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.bk-page{flex:0 1 640px;width:100%;max-width:640px;height:min(calc(100vh - 150px),760px);min-height:420px;overflow:auto;background:#fff;color:#14201f;border-radius:6px;box-shadow:0 10px 36px rgba(0,0,0,.16);text-align:left}
+.bk-in{padding:34px 36px 40px}
+.bk-h{text-align:center;font-size:26px;font-weight:800;margin:0 0 20px;letter-spacing:-.01em;color:#111}
+.bk-brand{text-align:center;font-size:30px;color:var(--teal);margin:6px 0 24px}
+.bk-me{display:block;width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto;border:4px solid var(--yellow)}
+.bk-in p{font-size:17px;line-height:1.75;margin:0 0 14px}
+.bk-tips{margin:0 0 18px;padding:0;list-style:none}
+.bk-tips li{position:relative;padding:8px 0 8px 30px;font-size:16px;line-height:1.6}
+.bk-tips li:before{content:"✓";position:absolute;left:4px;color:var(--teal);font-weight:900}
+.bk-in p.bk-wish{text-align:center;color:var(--teal);font-weight:700;margin-top:22px}
+.bk-sign{text-align:center;font-family:'Brush Script MT','Segoe Script',cursive;font-size:30px;margin-top:6px}
+.bk-cv{padding:0;display:flex;flex-direction:column;height:100%}
+.bk-cv img{width:100%;flex:1;min-height:0;object-fit:cover;display:block}
+.bk-cvm{padding:14px;text-align:center;font-weight:700;background:#fff7dd;font-size:15px}
+.bk-toc{display:flex;flex-direction:column;gap:2px}
+.bk-tr{display:flex;justify-content:space-between;gap:12px;align-items:center;text-align:left;border:0;background:#f6f7f5;border-bottom:1px solid #e1e5e2;padding:18px 18px;font:inherit;font-weight:700;font-size:16px;color:#14201f;cursor:pointer}
+.bk-tr:hover{background:#fff3c4}
+.bk-words{border:1px solid #e1e5e2;border-radius:8px;overflow:hidden}
+.bk-w{display:flex;justify-content:space-between;gap:14px;padding:10px 16px;font-size:17px;border-bottom:1px solid #e1e5e2;background:#fafbfa}
+.bk-w:nth-child(even){background:#fff}.bk-w:last-child{border-bottom:0}.bk-w b{font-weight:700}.bk-w span{color:#2a5a57;text-align:right}
+.bk-ch{text-align:center;font-size:22px;font-weight:800;margin:0 0 16px;color:#111}
+.bk-img{display:block;width:100%;max-height:230px;object-fit:cover;border-radius:12px;margin:0 0 6px}
+.bk-audw{display:flex;align-items:center;justify-content:center;gap:10px;margin:8px 0 18px;color:#5d6b69;font-size:14px;font-weight:600}
+.bk-aud{width:44px;height:44px;border-radius:50%;border:0;background:var(--teal);color:#fff;font-size:20px;cursor:pointer}
+.bk-in p.bk-p{font-size:19px;line-height:1.8;margin:0 0 18px}
+.bk-trp{padding:0 0 12px}
+.bk-corner{background:var(--yellow);color:#111;font-weight:800;font-size:13px;padding:9px 16px}
+.bk-ch2{text-align:center;font-size:17px;font-weight:800;margin:16px 16px 10px}
+.bk-e,.bk-t{padding:11px 18px;text-align:center;font-size:16px;line-height:1.55}
+.bk-e{background:#fff;font-weight:600}.bk-t{background:#eceeed;color:#33413f}
+.bk-note{text-align:center;color:#5d6b69}
+.bk-q{margin-bottom:18px}.bk-q p{font-weight:800;margin:0 0 6px}.bk-o{padding:4px 0 4px 14px;font-size:16px}.bk-ok{padding:8px 14px;background:#e4f6ec;border-radius:10px;color:#13693f;font-weight:700}
+.bk-bar{display:none;align-items:center;justify-content:space-between;margin-top:12px}
+.bk-count{text-align:center;font-weight:800;color:var(--muted);margin-top:12px}
+.bk-bar .bk-count{margin:0}
+@media(max-width:700px){.bk-side{display:none}.bk-bar{display:flex}.bk-count{display:none}.bk-bar .bk-count{display:block}.bk-stage{padding:10px 6px}.bk-in{padding:24px 18px 30px}.bk-page{height:min(74vh,720px)}.bk-title{font-size:14px}.bk-top .bk-btn{padding:8px 12px;font-size:13px}}
+
 @media(max-width:820px){.fl-hero-in{grid-template-columns:1fr;padding:110px 22px 36px}.fl-card{justify-self:start;max-width:320px}}
 </style>
 </head>
@@ -1232,27 +1277,106 @@ if(!window.claude){window.claude={use:function(){return Promise.resolve(null);}}
         });
       });
     }
+    /* ---- book-style story reader ---- */
+    var bookCur={},bookKey=null;
+    function T(tr,en){return window.arLang==='en'?en:tr;}
+    function buildPages(s){
+      var P=[{t:'intro'},{t:'cover'},{t:'toc'},{t:'words',rev:0}];
+      s.chapters.forEach(function(c,i){P.push({t:'read',i:i});P.push({t:'tr',i:i});});
+      P.push({t:'words',rev:1});P.push({t:'quiz'});P.push({t:'ans'});
+      return P;
+    }
+    function pageNo(P,t,i){for(var k=0;k<P.length;k++){if(P[k].t===t&&(i==null||P[k].i===i)&&!(t==='words'&&P[k].rev===0))return k;}return 0;}
+    function wordsPage(s,rev){
+      var d=el('div','bk-in');d.appendChild(el('h3','bk-h',rev?T('Kelimeleri tekrar et','Review the words'):T('Önemli kelimeler','Important words')));
+      var t=el('div','bk-words');s.vocab.forEach(function(w){var r=el('div','bk-w');r.appendChild(el('b',null,w.en));r.appendChild(el('span',null,w.tr));t.appendChild(r);});d.appendChild(t);return d;
+    }
+    function book(a,s,g,l,r){
+      a.textContent='';a.classList.add('book');
+      var P=buildPages(s),idx=bookCur[s.id]||0;if(idx>=P.length)idx=0;var au=null,aBtn=null;
+      var base='#free-library/'+g.id+'/'+l.id+'/'+r.id;
+      function stopAudio(){if(au){try{au.pause();}catch(e){}au=null;}aBtn=null;}
+      var top=el('div','bk-top');
+      var back=el('a','bk-btn','← '+T('Kütüphane','Library'));back.href=base;top.appendChild(back);
+      top.appendChild(el('div','bk-title',s.titleEn||L(s.title)));
+      var sh=el('a','bk-btn bk-share','↗ '+T('Paylaş','Share'));sh.target='_blank';sh.rel='noopener';
+      sh.href='https://wa.me/?text='+encodeURIComponent((s.titleEn||L(s.title))+' – '+location.origin+location.pathname+base+'/'+encodeURIComponent(s.id));top.appendChild(sh);
+      a.appendChild(top);
+      var stage=el('div','bk-stage');
+      var prev=el('button','bk-side','‹');prev.type='button';prev.setAttribute('aria-label','Önceki / Previous');
+      var next=el('button','bk-side','›');next.type='button';next.setAttribute('aria-label','Sonraki / Next');
+      var card=el('div','bk-page');
+      stage.appendChild(prev);stage.appendChild(card);stage.appendChild(next);a.appendChild(stage);
+      var bar=el('div','bk-bar');var bp=el('button','bk-btn bk-mob','‹ '+T('Geri','Back'));bp.type='button';var cnt=el('div','bk-count');var bn=el('button','bk-btn bk-mob',T('İleri','Next')+' ›');bn.type='button';
+      bar.appendChild(bp);bar.appendChild(cnt);bar.appendChild(bn);a.appendChild(bar);
+      function go(n){if(n<0||n>=P.length)return;idx=n;bookCur[s.id]=n;draw();}
+      function draw(){
+        stopAudio();card.textContent='';card.scrollTop=0;var pg=P[idx],c=pg.i!=null?s.chapters[pg.i]:null,d;
+        card.className='bk-page bkp-'+pg.t;
+        if(pg.t==='intro'){
+          d=el('div','bk-in');var im=el('img','bk-me');im.src='abdullah_circle.jpg';im.alt='';d.appendChild(im);
+          d.appendChild(el('h2','bk-brand','Abdullah Free Library'));
+          d.appendChild(el('h3','bk-h',T('Hikâyenin ardındaki fikir','The idea behind the stories')));
+          d.appendChild(el('p',null,T('Okumak, İngilizceni geliştirmenin en güçlü yollarından biridir. Hikâyeler kelimeleri bir olayla birlikte hatırlamana yardım eder; bu yüzden kelimeler aklında çok daha uzun kalır. Burada seviyene uygun hikâyeleri bulabilir, her bölümü sesli dinleyebilir ve sayfalar arasında oklarla geçebilirsin.','Reading is one of the strongest ways to improve your English. Stories help you remember words together with an event, so the words stay in your mind much longer. Here you can find stories for your level, listen to every chapter, and move between pages with the arrows.')));
+          d.appendChild(el('h3','bk-h',T('Okurken dikkat et','Important reading tips')));
+          var ul=el('ul','bk-tips');[
+            [T('Önce bölümü Türkçe çeviri olmadan, İngilizce oku. Kendini kaybolmuş hissedersen çeviri sayfasına geç.','First read the chapter in English without the translation. If you feel lost, go to the translation page.')],
+            [T('Asıl amaç her kelimeyi ezberlemek değil; hikâyeyi anlamak ve akıcı okumak.','The main goal is not to memorize every word, but to understand the story and read fluently.')],
+            [T('Hikâye bitince kelimelere bir kez daha bak; böylece aklında kalırlar.','After the story, review the words once more so you remember them.')],
+            [T('Soruları cevapla, sonra bir sonraki sayfadan cevaplarını kontrol et.','Answer the questions, then check your answers on the next page.')]
+          ].forEach(function(x){ul.appendChild(el('li',null,x[0]));});d.appendChild(ul);
+          d.appendChild(el('p','bk-wish',T('Bu hikâyenin İngilizcen için güçlü bir adım olmasını diliyorum!','I hope this story is a strong step for your English!')));
+          d.appendChild(el('div','bk-sign','Abdullah Raafat'));
+        }else if(pg.t==='cover'){
+          d=el('div','bk-in bk-cv');if(s.cover){var ci=el('img');ci.src=s.cover;ci.alt=s.titleEn||'';d.appendChild(ci);}
+          d.appendChild(el('div','bk-cvm',s.chapters.length+' '+T('bölüm','chapters')+' · '+T('Temel seviye','Basic level')));
+        }else if(pg.t==='toc'){
+          d=el('div','bk-in');d.appendChild(el('h3','bk-h',T('HİKÂYE İÇERİĞİ','STORY CONTENT')));var tl=el('div','bk-toc');
+          function row(txt,n){var b=el('button','bk-tr');b.type='button';b.appendChild(el('span',null,txt));b.appendChild(el('b',null,String(n+1)));b.onclick=function(){go(n);};tl.appendChild(b);}
+          s.chapters.forEach(function(ch,i){row(T('Bölüm ','Chapter ')+(i+1)+': '+ch.title,pageNo(P,'read',i));});
+          row(T('Kelimeleri tekrar et','Review the words'),P.length-3);
+          row(T('Okuduğunu anlama soruları','Reading Check'),P.length-2);
+          row(T('Cevaplar','Answers'),P.length-1);d.appendChild(tl);
+        }else if(pg.t==='words'){d=wordsPage(s,pg.rev);
+        }else if(pg.t==='read'){
+          d=el('div','bk-in');d.appendChild(el('h3','bk-ch',T('Bölüm ','Chapter ')+(pg.i+1)+': '+c.title));
+          if(c.img){var im2=el('img','bk-img');im2.src=c.img;im2.alt='';d.appendChild(im2);}
+          if(c.audio){var ab=el('button','bk-aud','🔊');ab.type='button';ab.setAttribute('aria-label',T('Bölümü dinle','Listen to the chapter'));
+            ab.onclick=function(){if(au&&aBtn===ab){au.pause();au=null;aBtn=null;ab.textContent='🔊';return;}stopAudio();au=new Audio(c.audio);aBtn=ab;ab.textContent='⏸';au.onended=function(){ab.textContent='🔊';au=null;aBtn=null;};au.onerror=function(){ab.textContent='🔊';};au.play().catch(function(){ab.textContent='🔊';});};
+            var aw=el('div','bk-audw');aw.appendChild(ab);aw.appendChild(el('span',null,T('Bölümü dinle','Listen to the chapter')));d.appendChild(aw);}
+          c.paras.forEach(function(p){d.appendChild(el('p','bk-p',p.map(function(x){return x.en;}).join(' ')));});
+        }else if(pg.t==='tr'){
+          d=el('div','bk-in bk-trp');d.appendChild(el('div','bk-corner',T('Çeviri sayfası – ihtiyacın olduğunda kullan','Translation page – use it when you need it')));
+          d.appendChild(el('h3','bk-ch2',T('Bölüm ','Chapter ')+(pg.i+1)+': '+c.title+' · '+c.tr));
+          var rows=el('div','bk-rows');c.paras.forEach(function(p){p.forEach(function(x){rows.appendChild(el('div','bk-e',x.en));rows.appendChild(el('div','bk-t',x.tr));});});d.appendChild(rows);
+        }else if(pg.t==='quiz'){
+          d=el('div','bk-in');d.appendChild(el('h3','bk-h',T('Okuduğunu anlama','Reading Check')));d.appendChild(el('p','bk-note',T('Hikâyeye göre doğru cevabı seç. Cevaplar bir sonraki sayfada.','Choose the correct answer. The answers are on the next page.')));
+          s.questions.forEach(function(q,qi){var qd=el('div','bk-q');qd.appendChild(el('p',null,(qi+1)+'. '+q.q));q.options.forEach(function(o,k){qd.appendChild(el('div','bk-o','ABC'.charAt(k)+') '+o));});d.appendChild(qd);});
+        }else{
+          d=el('div','bk-in');d.appendChild(el('h3','bk-h',T('Cevaplar','Answers')));
+          s.questions.forEach(function(q,qi){var qd=el('div','bk-q');qd.appendChild(el('p',null,(qi+1)+'. '+q.q));qd.appendChild(el('div','bk-ok','✓ '+'ABC'.charAt(q.answer)+') '+q.options[q.answer]));d.appendChild(qd);});
+          var fin=el('button','btn teal',done[s.id]?T('Tamamlandı!','Done!'):T('✓ Tamamladım','✓ Mark as done'));fin.type='button';
+          fin.onclick=function(){done[s.id]=1;try{localStorage.setItem('flDone',JSON.stringify(done));}catch(e){}fin.textContent=T('Tamamlandı!','Done!');};d.appendChild(fin);
+        }
+        card.appendChild(d);card.scrollTop=0;
+        cnt.textContent=(idx+1)+' / '+P.length;
+        prev.disabled=bp.disabled=idx===0;next.disabled=bn.disabled=idx===P.length-1;
+      }
+      prev.onclick=bp.onclick=function(){go(idx-1);};next.onclick=bn.onclick=function(){go(idx+1);};
+      var tx=null;card.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+      card.addEventListener('touchend',function(e){if(tx==null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>70)go(idx+(dx<0?1:-1));},{passive:true});
+      bookKey=function(k){if(k==='ArrowRight')go(idx+1);else if(k==='ArrowLeft')go(idx-1);};
+      draw();
+    }
+    if(!window.__flKeys){window.__flKeys=1;document.addEventListener('keydown',function(e){var rd=document.getElementById('flReader');if(!bookKey||!rd||rd.hidden||(e.target&&/INPUT|TEXTAREA/.test(e.target.tagName)))return;bookKey(e.key);});}
+
     function reader(g,l,r,id){
       return stories(r).then(function(list){
         var s=list.filter(function(x){return x.id===id;})[0];
         if(!s){location.hash='#free-library/'+g.id+'/'+l.id+'/'+r.id;return;}
         show('reader');
         crumbs([['Free Library','#free-library'],[L(l.title),'#free-library/'+g.id+'/'+l.id],[L(r.title),'#free-library/'+g.id+'/'+l.id+'/'+r.id],[L(s.title),null]]);
-        var a=$('flReader');a.textContent='';if(s.cover){var ci=el('img','fl-rcover');ci.src=s.cover;ci.alt='';a.appendChild(ci);}a.appendChild(el('h2',null,L(s.title)));
-        if(s.summary)a.appendChild(el('p','lead',L(s.summary))).style.textAlign='left';
-        if(s.audio){var au=el('audio');au.controls=true;au.src=s.audio;a.appendChild(au);}
-        if(s.video){var vd=el('video');vd.controls=true;vd.src=s.video;a.appendChild(vd);}
-        var tools=el('div','fl-rtools'),showTr=true;
-        var tb=el('button','btn line',window.arLang==='en'?'Hide Turkish':'Türkçeyi gizle');tb.type='button';
-        tb.onclick=function(){showTr=!showTr;[].forEach.call(a.querySelectorAll('.tr'),function(n){n.hidden=!showTr;});tb.textContent=showTr?(window.arLang==='en'?'Hide Turkish':'Türkçeyi gizle'):(window.arLang==='en'?'Show Turkish':'Türkçeyi göster');};
-        tools.appendChild(tb);
-        if('speechSynthesis' in window){var sp=el('button','btn teal',window.arLang==='en'?'🔊 Listen':'🔊 Dinle');sp.type='button';sp.onclick=function(){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance((s.parts||[]).map(function(p){return p.en;}).join(' '));u.lang='en-GB';u.rate=.85;speechSynthesis.speak(u);}catch(e){}};tools.appendChild(sp);}
-        a.appendChild(tools);
-        (s.parts||[]).forEach(function(p){var d=el('div','fl-part');d.appendChild(el('div','en',p.en));if(p.tr)d.appendChild(el('div','tr',p.tr));a.appendChild(d);});
-        if((s.vocab||[]).length){a.appendChild(el('h3',null,window.arLang==='en'?'Words':'Kelimeler'));var v=el('div','fl-vocab');s.vocab.forEach(function(w){var d=el('div');d.appendChild(el('b',null,w.en));d.appendChild(el('span',null,w.tr));v.appendChild(d);});a.appendChild(v);}
-        if((s.questions||[]).length){a.appendChild(el('h3',null,window.arLang==='en'?'Questions':'Sorular'));s.questions.forEach(function(q){var d=el('div','fl-q');d.appendChild(el('p',null,q.q));var o=el('div','opts');q.options.forEach(function(t,k){var b=el('button',null,t);b.type='button';b.onclick=function(){[].forEach.call(o.children,function(x){x.disabled=true;});b.className=k===q.answer?'ok':'bad';if(k!==q.answer)o.children[q.answer].className='ok';};o.appendChild(b);});d.appendChild(o);a.appendChild(d);});}
-        var fin=el('button','btn teal',window.arLang==='en'?'✓ Mark as done':'✓ Tamamladım');fin.type='button';fin.style.marginTop='26px';
-        fin.onclick=function(){done[s.id]=1;try{localStorage.setItem('flDone',JSON.stringify(done));}catch(e){}fin.textContent=window.arLang==='en'?'Done!':'Tamamlandı!';};a.appendChild(fin);
+        book($('flReader'),s,g,l,r);
         window.scrollTo(0,0);
       });
     }
