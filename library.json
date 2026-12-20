@@ -1,29 +1,47 @@
 {
-  "_doc": "Catalog of the Abdullah Free Library. goals -> levels -> resources. To add a goal or level, add an object here; the page builds itself from this file. A resource of type 'stories' points to a story collection file in 'data'. Set 'soon': true to show a card as coming soon.",
-  "goals": [
+ "_doc": "Catalog of the Abdullah Free Library. goals -> levels -> resources. To add a goal or level, add an object here; the page builds itself from this file. A resource of type 'stories' points to a story collection file in 'data'. Set 'soon': true to show a card as coming soon.",
+ "goals": [
+  {
+   "id": "speaking",
+   "icon": "💬",
+   "title": {
+    "tr": "Konuşma",
+    "en": "Speaking"
+   },
+   "description": {
+    "tr": "Konuşma pratiğini ücretsiz kaynaklarla geliştir.",
+    "en": "Build your speaking with free resources."
+   },
+   "levels": [
     {
-      "id": "speaking",
-      "icon": "💬",
-      "title": { "tr": "Konuşma", "en": "Speaking" },
-      "description": { "tr": "Konuşma pratiğini ücretsiz kaynaklarla geliştir.", "en": "Build your speaking with free resources." },
-      "levels": [
-        {
-          "id": "basic",
-          "cefr": "A1–A2",
-          "title": { "tr": "Temel seviye", "en": "Basic level" },
-          "description": { "tr": "Yeni başlayanlar ve temel seviyedekiler için.", "en": "For beginners and basic-level learners." },
-          "resources": [
-            {
-              "id": "stories",
-              "type": "stories",
-              "icon": "📖",
-              "title": { "tr": "Hikâyeler", "en": "Stories" },
-              "description": { "tr": "Kısa İngilizce hikâyeleri oku, kelimeleri öğren ve sesli tekrar et.", "en": "Read short English stories, learn the words and repeat out loud." },
-              "data": "library/stories-basic.json"
-            }
-          ]
-        }
-      ]
+     "id": "basic",
+     "cefr": "A1–A2",
+     "title": {
+      "tr": "Temel seviye",
+      "en": "Basic level"
+     },
+     "description": {
+      "tr": "Yeni başlayanlar ve temel seviyedekiler için.",
+      "en": "For beginners and basic-level learners."
+     },
+     "resources": [
+      {
+       "id": "stories",
+       "type": "stories",
+       "icon": "📖",
+       "title": {
+        "tr": "Hikâyeler",
+        "en": "Stories"
+       },
+       "description": {
+        "tr": "Kısa İngilizce hikâyeleri oku, kelimeleri öğren ve sesli tekrar et.",
+        "en": "Read short English stories, learn the words and repeat out loud."
+       },
+       "data": "stories-basic.json"
+      }
+     ]
     }
-  ]
+   ]
+  }
+ ]
 }

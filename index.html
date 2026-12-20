@@ -848,7 +848,7 @@ footer{padding:26px 22px 14px;color:var(--muted);font-size:14.5px;display:flex;j
       <a class="btn" href="#fl-goals" id="flStart">Kütüphaneye göz at ve başla ↓</a>
     </div>
     <figure class="fl-card">
-      <img src="library/abdullah-library.jpg" width="760" height="885" alt="Abdullah Raafat" loading="eager">
+      <img src="abdullah-library.jpg" width="760" height="885" alt="Abdullah Raafat" loading="eager">
       <figcaption><b>Abdullah Raafat</b><span>İngilizce öğretmeni</span></figcaption>
     </figure>
   </div>
@@ -1185,7 +1185,7 @@ if(!window.claude){window.claude={use:function(){return Promise.resolve(null);}}
     function L(o){return !o?'':(typeof o==='string'?o:(window.arLang==='en'?(o.en||o.tr):(o.tr||o.en)))||'';}
     function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
     function getJSON(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(u);return r.json();});}
-    function load(){return CAT?Promise.resolve(CAT):getJSON('library/library.json').then(function(c){CAT=c;return c;});}
+    function load(){return CAT?Promise.resolve(CAT):getJSON('library.json').then(function(c){CAT=c;return c;});}
     function goal(id){return CAT.goals.filter(function(g){return g.id===id;})[0];}
     function level(g,id){return g.levels.filter(function(l){return l.id===id;})[0];}
     function parse(){var p=location.hash.replace(/^#free-library\/?/,'').split('/').filter(Boolean);return {goal:p[0],level:p[1],res:p[2],item:p[3]};}
