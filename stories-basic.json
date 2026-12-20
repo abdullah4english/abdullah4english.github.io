@@ -1,0 +1,6 @@
+{
+  "_doc": "Story collection for Speaking > Basic level. Add stories to the 'stories' array; the site shows them automatically (no code change needed). See library/README.md for the fields.",
+  "goal": "speaking",
+  "level": "basic",
+  "stories": []
+}
